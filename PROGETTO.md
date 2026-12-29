@@ -34,7 +34,7 @@ Ogni indizio mostra titolo, contenuto, destinatario previsto dalla storia e tre 
 Dopo l'invio l'indizio diventa sbiadito, non è più cliccabile e mostra a chi è andato. Per farlo conoscere ad altri, si fa a voce.
 
 - 💡 **Conferma prima dell'invio** ("Inviare a Laura?"), perché non si può annullare.
-- 💡 **Simbolo 🔑 sugli indizi indispensabili** (P17, P21, P22, P33): senza questi il caso non si risolve.
+- 💡 **Simbolo 🔑 sugli indizi che servono alla soluzione** (elenco in `INDIZI.md`).
 - 💡 **Avviso sull'ordine** per le coppie: P10 prima di P28, P13 prima di P34.
 
 **Personaggi:** le 13 schede complete e chi è collegato in quel momento.
@@ -61,49 +61,24 @@ Dopo l'invio l'indizio diventa sbiadito, non è più cliccabile e mostra a chi �
 | **Foto con cornice** (quelle del kit) | P01, P10, P24, P28 |
 | **Chat in stile WhatsApp** | P03, P05, P07, P13, P34, P37; P29 come vocale con trascrizione |
 | **Documento ufficiale o stampa** | P04, P08, P09, P12, P14, P16, P23, P25, P26, P27, P35, P38 |
-| **Pagina di taccuino** (ricordi) | P06, P17, P18, P20, P21, P30, P32, P33, P36 |
+| **Pagina di taccuino** (ricordi) | P06, P17, P18, P20, P21, P30, P32, P33, P36, P40 |
 | **Dattiloscritto** | P15, P22 |
-| **Ritaglio di giornale** | 💡 Nuovo indizio iniziale di Adele |
+| **Ritaglio di giornale** | P39, nuovo indizio iniziale di Adele |
 
 P11, il gemello, non si invia: è già nella scena del crimine.
 
-## 6. Indizio iniziale 💡
+## 6. Indizi iniziali e testi
 
-Ognuno parte con un indizio, ma nel kit l'Atto 1 ne prevede solo per 5 personaggi. Propongo di anticiparne altri 7 e scriverne uno nuovo.
-
-| Personaggio | Indizio iniziale | Atto nel kit |
-|---|---|---|
-| Roberto | P01 Fotografia del festival, 2005 | 1 |
-| Marta | P02 Dedica autografa | 1 |
-| Laura | P03 Messaggio di Alessandro | 1 |
-| Dario | P04 Due attribuzioni | 1 |
-| Giulio | P05 Appuntamento rinviato | 1 |
-| Irene | P07 Messaggi di Elia | 2 |
-| Alessandro | P08 Bozza di testamento | 2 |
-| Marcello | P09 Riepilogo dei debiti | 2 |
-| Pietro | P13 Conversazione Adele-Giulio | 2 |
-| Elena | P14 Accordo editoriale clandestino | 2 |
-| Elia | P15 Manoscritto di Claudia | 3 |
-| Vittorio | P26 Proprietà di Villa Aurora | 4 |
-| Adele | **Da scrivere:** articolo sulla "musa" di Alberto | nuovo |
-
-Alla narratrice restano da inviare **25 indizi e 13 lettere**.
+Ognuno dei 13 personaggi parte con un indizio; altri 26 e le 13 lettere li invia la narratrice. Testi, destinatari e atto consigliato sono in [`INDIZI.md`](INDIZI.md).
 
 ## 7. Correzioni alla storia
 
-La scena del crimine è visibile da subito, quindi il gioco comincia **a corpo già ritrovato**. Gli alibi possono stare nella scheda fin dall'inizio, senza la seconda busta di cui avevamo parlato.
+La scena del crimine è visibile da subito, quindi il gioco comincia **a corpo già ritrovato** e gli alibi stanno nella scheda fin dall'inizio.
 
-1. **Pietro:** durante il delitto non è più in sala lettura, ma nelle camere degli invitati. Altrimenti smonta subito l'alibi di Marcello.
-2. **Orari:** Dario, Elia, Roberto e Laura hanno un alibi "fino alle 23:45 circa", non fino alle 23:46, che è l'ora esatta del delitto.
-3. **Marta:** via la frase che le rivela la relazione tra Claudia e Marcello.
-4. **Marcello:** la scheda gli dice della frase detta a Pietro alle 23:51 e del gemello perso.
-5. **P21:** il passaggio sulla lettera era nuovo e non compariva negli estratti già inviati.
-6. **Innocenti:** tutte e 12 le schede dicono chiaramente "non hai ucciso Alberto".
-7. **P23:** riporta solo il registro telefonico, senza dare per scontato ciò che Marcello ha dichiarato.
-8. **P24:** la foto è un selfie di Giulio.
-9. **P10:** via la frase "L'originale sarà disponibile più avanti".
-10. **Dario:** sostituire la missione sul contratto, che nel kit non ha risposta.
-11. **Stanze:** Adele e Giulio erano nella "Saletta musica", come sulla mappa.
+Le modifiche alle schede sono in [`INDIZI.md`](INDIZI.md), sezione 6. In più:
+
+- **Dario:** sostituire la missione sul contratto, che nel kit non ha risposta.
+- **Stanze:** Adele e Giulio erano nella "Saletta musica", come sulla mappa.
 
 ## 8. Tecnologie
 
@@ -117,6 +92,8 @@ Il repository resta pubblico, per scelta: può contenere la storia, ma mai le pa
 
 ## 9. Ordine dei lavori
 
+La serata è il 31 dicembre 2026.
+
 1. Testi corretti, accessi e vista giocatore.
 2. Pannello narratrice e invio degli indizi.
 3. Stili degli indizi, mappa nuova e scena del crimine.
@@ -125,6 +102,5 @@ Il repository resta pubblico, per scelta: può contenere la storia, ma mai le pa
 
 ## 10. Da decidere
 
-- La data della serata: è il 31 dicembre 2026?
-- Gli indizi iniziali della sezione 6 vanno bene?
+- Approvare la revisione degli indizi in `INDIZI.md`.
 - Extra possibili: messaggio della narratrice a tutti, orologio di gioco, missioni da spuntare.
