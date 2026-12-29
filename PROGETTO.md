@@ -109,7 +109,7 @@ La scena del crimine è visibile da subito, quindi il gioco comincia **a corpo g
 
 - **React, TypeScript, Vite e Tailwind CSS** per l'interfaccia.
 - **Supabase** per accessi, dati e invio degli indizi in tempo reale.
-- **Vercel** per il link pubblico.
+- **Netlify** per il link pubblico, collegato a GitHub: a ogni aggiornamento del codice il sito si aggiorna da solo.
 
 Segreti e indizi non inviati restano sul server: il telefono riceve solo ciò che quel giocatore può vedere. Testi della storia e password non finiscono nel codice della pagina.
 
