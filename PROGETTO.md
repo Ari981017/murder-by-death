@@ -45,7 +45,7 @@ Dopo l'invio l'indizio diventa sbiadito, non è più cliccabile e mostra a chi �
 
 | Sezione | Contenuto |
 |---|---|
-| **Il mio personaggio** | Foto, presentazione, segreto, alibi, relazioni, missioni |
+| **Il mio personaggio** | Foto, presentazione, storia, segreto, la tua notte, legami, missioni |
 | **Indizi** | Quello iniziale e quelli ricevuti, dal più recente, con avviso per i nuovi |
 | **Villa** | Mappa ridisegnata e scena del crimine, visibili a tutti da subito |
 | **Personaggi** | I 13 ospiti: si toccano per leggere una breve descrizione pubblica, senza segreti |
