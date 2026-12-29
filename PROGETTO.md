@@ -75,10 +75,7 @@ Ognuno dei 13 personaggi parte con un indizio; altri 26 e le 13 lettere li invia
 
 La scena del crimine è visibile da subito, quindi il gioco comincia **a corpo già ritrovato** e gli alibi stanno nella scheda fin dall'inizio.
 
-Le modifiche alle schede sono in [`INDIZI.md`](INDIZI.md), sezione 6. In più:
-
-- **Dario:** sostituire la missione sul contratto, che nel kit non ha risposta.
-- **Stanze:** Adele e Giulio erano nella "Saletta musica", come sulla mappa.
+Storia, cronologia, 13 schede complete, scena del crimine e finale sono in [`STORIA.md`](STORIA.md).
 
 ## 8. Tecnologie
 
@@ -102,5 +99,5 @@ La serata è il 31 dicembre 2026.
 
 ## 10. Da decidere
 
-- Approvare la revisione degli indizi in `INDIZI.md`.
+- Approvare la storia in `STORIA.md` e gli indizi in `INDIZI.md`.
 - Extra possibili: messaggio della narratrice a tutti, orologio di gioco, missioni da spuntare.

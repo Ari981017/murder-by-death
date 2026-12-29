@@ -16,7 +16,7 @@ Nessun indizio basta da solo: bisogna incrociarne diversi, in mano a persone div
 
 1. **Chi ha letto la pagina?** Pietro ha sentito alle sue spalle, vicino al camino, una voce maschile parlare di "una lettera che non arriva" (P17). Quell'idea era solo nella pagina stampata alle 23:37 (P21, P22, P33). Chi ha parlato era stato nello studio.
 2. **Chi c'era al camino?** Il selfie delle 23:51 mostra tre uomini: Marcello, Alessandro e Giulio (P24). Sono anche i tre con i gemelli uguali (P18).
-3. **Chi dei tre?** Le foto di Giulio lo collocano in salone (P24). I rumori dall'archivio coprono Alessandro (P40), che Adele ha visto lì vicino (P32). Resta Marcello.
+3. **Chi dei tre?** Le foto di Giulio lo collocano in salone (P24). I rumori dall'archivio coprono Alessandro (P40), che Adele ha visto lì vicino (P32). Resta Marcello, che diceva di telefonare: ma i cellulari non avevano rete e il fisso non è stato usato (P23).
 4. **Perché?** La dedica "A M." (P02), l'uomo con gli occhiali (P20, P01) e la risposta mai arrivata (P06) portano a lui e Claudia.
 
 **Il falso colpevole più forte è Alessandro:** debiti, testamento, gemelli, bugia sull'alibi e corridoio. Seguono Elia, Vittorio, Marta, Elena e Pietro.
@@ -60,7 +60,7 @@ Ho tolto da tutte le carte i commenti che suggerivano come interpretarle.
 | **P12** ✏️ | Vittorio | *Documento.* Polizza sulla vita di Alberto Moretti. Beneficiaria: Elena Moretti. |
 | **P16** ✏️ | Roberto | *Documento.* Registro editoriale, 18/04/2006: Marta De Luca, 12.000 euro, «anticipo editoriale». |
 | **P18** | Alessandro | *Taccuino.* A una premiazione Alberto, Marcello e Giulio ricevettero gemelli argentati identici. Stasera quelli di Alberto li indossavi tu. |
-| **P23** ✏️ | Irene | *Documento.* Registro del telefono fisso della villa, 31/12: nessuna chiamata tra le 23:30 e mezzanotte. |
+| **P23** 🔑✏️ | Irene | *Documento.* Registro del telefono fisso della villa, 31/12: nessuna chiamata tra le 23:30 e le 23:55. |
 | **P29** ✏️ | Pietro | *Vocale di Alberto, 30/12.* «So che hai copiato i documenti. Se domani quelle pagine finiscono in altre mani, partirà una denuncia.» |
 | **P36** ✏️ | Vittorio | *Taccuino.* Alle 23:20 litigasti con Alberto nello studio. Venivi dal giardino e avevi le scarpe bagnate. La fotografia era ancora intera, sulla scrivania; accanto c'era un bicchiere. |
 
@@ -94,7 +94,7 @@ Qui vanno anche le 13 lettere di Alberto (vedi sezione 5).
 | **P34** | Adele | *Chat.* Adele: «Gli ho dato tempo fino a stasera. Domani non sarà più un problema nostro.» Giulio: «Hai già parlato con l'avvocato?» Adele: «Sì, se non ritira quelle pagine partirà la diffida.» |
 | **P40** 🔑🆕 | Marta | *Taccuino.* Eri in biblioteca. Dalle 23:40, per una decina di minuti, dall'archivio accanto venivano rumori di cassetti e scatole spostate, quasi senza pausa. Non sai chi fosse. |
 
-P11, il gemello, resta nella scena del crimine.
+P11, il gemello, resta nella scena del crimine, dove ora c'è anche l'arma (vedi `STORIA.md`).
 
 **Totale:** 39 indizi, cioè 13 iniziali e 26 da inviare, più 13 lettere.
 
@@ -104,16 +104,6 @@ Restano come nel kit, tranne quella a **Marcello**, che diceva "Tu, più di chiu
 
 > «Abbiamo costruito insieme qualcosa di straordinario, e nessuno dei due ne conosceva davvero il prezzo. Ci sono verità che non ho avuto il coraggio di dirti. Vorrei farlo prima che l'anno finisca. Alberto.»
 
-## 6. Modifiche alle schede
+## 6. Schede e cronologia
 
-- **Marcello:** alle 23:49 lascia lo studio, dove ha perso un gemello e ha letto l'ultima pagina. Alle 23:51, vicino al camino, gli sfugge la frase sulla lettera: può negarlo. Come alibi dichiara una telefonata in sala lettura.
-- **Alessandro e Giulio:** alle 23:51 erano al camino con lui. La musica era alta: hanno sentito parlare, ma non hanno capito cosa sia stato detto né da chi.
-- **Alessandro:** dalle 23:40 alle 23:50 rovista in archivio. Può mentire e dire che era in camera.
-- **Giulio:** ha scattato foto alle 23:14, 23:44, 23:47 e 23:51.
-- **Elena:** può dire che era al telefono con l'avvocato. Così il registro (P23) mette in dubbio due persone, non solo Marcello.
-- **Pietro:** durante il delitto era nelle camere degli invitati. Non ha parlato con Marcello: ha solo sentito una voce.
-- **Marta:** via la frase su Claudia e Marcello amanti.
-- **Roberto:** sapeva che Claudia aveva un amore segreto, ma non con chi.
-- **Vittorio, Dario e Marta:** hanno ricevuto da Alberto un estratto il 30 dicembre. Riguardava, nell'ordine, la villa, la sceneggiatura e il manoscritto di Claudia.
-- **Dario, Elia, Roberto, Laura:** alibi fino alle 23:45 circa.
-- **Tutti gli innocenti:** la scheda dice chiaramente "non hai ucciso Alberto".
+Le 13 schede riscritte, la cronologia, la scena del crimine e il finale sono in [`STORIA.md`](STORIA.md).
