@@ -54,6 +54,8 @@ export function Narratrice({ esci }: { esci: () => Promise<void> }) {
 
   const di = (t: string) => { setMessaggio(t); setTimeout(() => setMessaggio((m) => (m === t ? '' : m)), 5000) }
   const nome = (id: string) => nomeProprio(d!.persone.find((p) => p.id === id)!.name)
+  /** Chi non ha ancora questo indizio. */
+  const senza = (clue: string) => d!.persone.map((p) => p.id).filter((p) => !perIndizio.get(clue)?.some((c) => c.character_id === p))
   const elenco = (ids: string[]) => (ids.length === d!.persone.length ? 'tutti' : ids.map(nome).join(', '))
 
   const invia = async ({ indizio, a }: Invio) => {
@@ -64,7 +66,7 @@ export function Narratrice({ esci }: { esci: () => Promise<void> }) {
       // Se la notifica non parte, l'indizio è comunque arrivato nell'app.
       avvisa(arrivati).catch(() => di("Indizio arrivato, ma l'avviso sul telefono non è partito"))
     } catch (e) {
-      di((e as Error).message.includes('già inviato') ? 'Questo indizio era già stato inviato' : 'Invio non riuscito: controlla la connessione e riprova')
+      di((e as Error).message.includes('già inviato') ? 'Questa persona ha già l\'indizio' : 'Invio non riuscito: controlla la connessione e riprova')
     }
     setConferma(null)
     setScelta(null)
@@ -94,7 +96,7 @@ export function Narratrice({ esci }: { esci: () => Promise<void> }) {
           {atto === 'L' && lettereDaDare > 0 && <button className="bottone oro mb-4 w-full" onClick={() => setConferma({ indizio: null, a: [] })}><Icona nome="invia" className="size-5" />Consegna {lettereDaDare === 13 ? 'tutte le 13 lettere' : `le ${lettereDaDare} lettere rimaste`}</button>}
           <ul className="grid gap-3">
             {visibili.map((x) => {
-              const g = d.guide.get(x.id)!, dati = perIndizio.get(x.id)
+              const g = d.guide.get(x.id)!, dati = perIndizio.get(x.id), mancano = senza(x.id)
               const su = aperto === x.id
               return (
                 <li key={x.id} className={dati ? 'rounded-xl border border-white/10' : 'riquadro'}>
@@ -105,7 +107,7 @@ export function Narratrice({ esci }: { esci: () => Promise<void> }) {
                       <b className="titolo block text-xl">{x.title}</b>
                       {g.is_key && <span className="text-[.95rem] text-oro-chiaro">🔑 Serve per la soluzione</span>}
                       {g.is_decoy && <span className="text-[.95rem] text-nebbia">🎭 Sposta i sospetti da Marcello</span>}
-                      {dati && <span className="flex items-start gap-1.5 text-sm"><Icona nome="spunta" className="mt-0.5 size-4" />{dati.length === d.persone.length ? `Dato a tutti, letto da ${dati.filter((c) => c.read_at).length}` : `Dato a ${dati.map((c) => `${nome(c.character_id)}${c.read_at ? ' (letto)' : ''}`).join(', ')}`}, {ora(dati[0].sent_at)}</span>}
+                      {dati && <span className="flex items-start gap-1.5 text-sm"><Icona nome="spunta" className="mt-0.5 size-4" />{dati.length === d.persone.length ? `Dato a tutti, letto da ${dati.filter((c) => c.read_at).length}` : `Dato a ${dati.map((c) => `${nome(c.character_id)} alle ${ora(c.sent_at)}${c.read_at ? ' (letto)' : ''}`).join(', ')}`}</span>}
                     </span>
                     <Icona nome="avanti" className={`size-5 text-oro transition-transform ${su ? '-rotate-90' : 'rotate-90'}`} />
                   </button>
@@ -122,6 +124,10 @@ export function Narratrice({ esci }: { esci: () => Promise<void> }) {
                         <button className="bottone oro col-span-2 text-lg" onClick={() => setConferma({ indizio: x, a: [g.suggested_character] })}><Icona nome="invia" className="size-5" />Invia a {nome(g.suggested_character)}</button>
                         <button className="bottone bordo" onClick={() => setScelta({ indizio: x, a: [g.suggested_character] })}>A più persone</button>
                         <button className="bottone bordo" onClick={() => setConferma({ indizio: x, a: d.persone.map((p) => p.id) })}>A tutti</button>
+                      </div>}
+                      {dati && mancano.length > 0 && <div className="mt-5 grid grid-cols-2 gap-2">
+                        <button className="bottone oro" onClick={() => setScelta({ indizio: x, a: [] })}>Invia ad altri</button>
+                        <button className="bottone bordo" onClick={() => setConferma({ indizio: x, a: mancano })}>A tutti gli altri</button>
                       </div>}
                     </div>
                   )}
@@ -185,19 +191,19 @@ export function Narratrice({ esci }: { esci: () => Promise<void> }) {
       {scelta && !conferma && (
         <Finestra titolo="A chi lo mandi?" chiudi={() => setScelta(null)}>
           <ul className="grid gap-1.5">
-            {d.persone.map((p) => (
+            {d.persone.filter((p) => senza(scelta.indizio!.id).includes(p.id)).map((p) => (
               <li key={p.id}><label className="flex min-h-14 items-center gap-3 rounded-lg bg-notte/50 px-3 text-lg">
                 <input type="checkbox" className="size-6 accent-oro" checked={scelta.a.includes(p.id)} onChange={(e) => setScelta({ ...scelta, a: d.persone.map((q) => q.id).filter((q) => (q === p.id ? e.target.checked : scelta.a.includes(q))) })} />
                 <Volto id={p.id} className="size-10" />{nomeProprio(p.name)}
               </label></li>
             ))}
           </ul>
-          <button className="bottone oro sticky bottom-0 mt-4 w-full text-lg" disabled={!scelta.a.length} onClick={() => setConferma(scelta)}>{scelta.a.length === 1 ? 'Continua con 1 persona' : `Continua con ${scelta.a.length} persone`}</button>
+          <button className="bottone oro sticky bottom-0 mt-4 w-full text-lg" disabled={!scelta.a.length} onClick={() => setConferma(scelta)}>{!scelta.a.length ? 'Scegli almeno una persona' : scelta.a.length === 1 ? 'Continua con 1 persona' : `Continua con ${scelta.a.length} persone`}</button>
         </Finestra>
       )}
       {conferma && (
         <Finestra titolo={conferma.indizio ? 'Confermi l\'invio?' : 'Consegni le lettere?'} chiudi={() => setConferma(null)}>
-          <p className="mb-5 text-lg">{conferma.indizio ? <><b>{conferma.indizio.title}</b> andrà a <b>{elenco(conferma.a)}</b>.</> : 'Ogni personaggio riceverà la sua lettera.'} Non si può annullare né inviare di nuovo.</p>
+          <p className="mb-5 text-lg">{conferma.indizio ? <><b>{conferma.indizio.title}</b> andrà a <b>{elenco(conferma.a)}</b>.</> : 'Ogni personaggio riceverà la sua lettera.'} Non si può annullare.</p>
           <div className="grid grid-cols-2 gap-3"><button className="bottone bordo" onClick={() => setConferma(null)}>Annulla</button><button className="bottone oro" disabled={occupata} onClick={() => void invia(conferma)}>{occupata ? 'Invio…' : 'Invia'}</button></div>
         </Finestra>
       )}
