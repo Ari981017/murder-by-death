@@ -14,7 +14,7 @@
 
 Nessun indizio basta da solo: bisogna incrociarne diversi, in mano a persone diverse.
 
-1. **Chi ha letto la pagina?** Pietro ha sentito alle sue spalle, vicino al camino, una voce maschile parlare di "una lettera che non arriva" (P17). Quell'idea era solo nella pagina stampata alle 23:37 (P21, P22, P33). Chi ha parlato era stato nello studio.
+1. **Chi ha letto la pagina?** Pietro ha sentito alle sue spalle, vicino al camino, una voce maschile parlare di "due persone" separate da una lettera (P17). Di quelle due persone Alberto parlava solo nella pagina stampata alle 23:37 (P21, P22, P33): chi ha parlato l'aveva letta, quindi era stato nello studio.
 2. **Chi c'era al camino?** Il selfie delle 23:51 mostra tre uomini: Marcello, Alessandro e Giulio (P24). Sono anche i tre con i gemelli uguali (P18).
 3. **Chi dei tre?** Le foto di Giulio lo collocano in salone (P24). I rumori dall'archivio coprono Alessandro (P40), che Adele ha visto lì vicino (P32). Resta Marcello, che diceva di telefonare: ma i cellulari non avevano rete e il fisso non è stato usato (P23).
 4. **Perché?** La dedica "A M." (P02), l'uomo con gli occhiali (P20, P01) e la risposta mai arrivata (P06) portano a lui e Claudia.
@@ -76,7 +76,7 @@ Qui vanno anche le 13 lettere di Alberto (vedi sezione 6).
 | **P19** | Laura | *Lettera, febbraio 2006.* «Non riesco a capire come tu abbia potuto consegnargli quelle pagine. Ti avevo chiesto soltanto di leggerle, non di decidere del loro destino. Claudia» |
 | **P20** 🔑✏️ | Vittorio | *Taccuino.* Estate 2005: lontano dal festival vedesti Claudia passeggiare mano nella mano con un uomo. Era distante: capelli scuri, occhiali. Non era Alberto. |
 | **P21** 🔑✏️ | Dario | *Taccuino.* Alle 23:34 Alberto stava aggiungendo un passaggio all'ultima pagina dell'autobiografia. Ti disse: «Questo non l'ha ancora letto nessuno». Non te lo mostrò. |
-| **P22** 🔑 | Laura | *Dattiloscritto trovato nello studio.* «Per anni ho lasciato che due persone credessero di essere state tradite l'una dall'altra. Non è stato il libro a separarli, ma una lettera mai consegnata.» |
+| **P22** 🔑 | Laura | *Dattiloscritto trovato nello studio.* «Per anni ho lasciato che due persone credessero di essere state tradite l'una dall'altra.» Il resto della pagina manca. |
 | **P31** ✏️ | Elia | *Lettera di Alberto a Laura.* «Ti chiedo di non parlare dell'origine del libro. Alessandro ha bisogno di stabilità, e il nostro accordo dipende da questo.» |
 | **P35** ✏️ | Roberto | *Documento, 2006.* Contratto de "L'ultima pagina". Alberto Moretti dichiara alla casa editrice di esserne l'unico autore. |
 | **P37** ✏️ | Elena | *Messaggio di Alberto, 30/12, 16:12, inviato a Marcello, Dario, Vittorio e Marta.* «A ognuno di voi devo una verità. Vi mando le pagine che vi riguardano. Non ho il diritto di chiedervi di perdonarmi.» Gli allegati non si aprono. |
