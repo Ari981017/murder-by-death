@@ -11,7 +11,11 @@ const storia = leggi('STORIA.md')
 const guida = leggi('INDIZI.md')
 const sezione = (t, n) => t.split(/^(?=## )/m).find((s) => s.startsWith(`## ${n}.`)) ?? errore(`manca la sezione ${n}`)
 
-const personaggi = sezione(storia, 6).split(/^(?=### )/m).slice(1).map((s, i) => {
+// Nell'app i codici non si vedono: al loro posto va il titolo.
+const titoli = new Map([...indizi.map((x) => [x.id, `«${x.titolo}»`]), ['P11', 'il gemello'], ['R1', 'il gemello'], ['R4', 'il testamento strappato']])
+const senzaCodici = (s) => s && s.replace(/\b([PR]\d\d?)(\/(?=[PR]\d))?/g, (m, id, barra) => (titoli.has(id) ? titoli.get(id) + (barra ? ', ' : '') : m))
+
+const personaggi = sezione(storia, 5).split(/^(?=### )/m).slice(1).map((s, i) => {
   const [, nome, eta, ruolo] = s.match(/^### (.+), (\d+) anni, (.+)$/m)
   const campo = (c, serve = true) => {
     const m = s.match(new RegExp(`^- \\*\\*${c}:\\*\\* (.+)$`, 'm'))
@@ -43,13 +47,14 @@ const tutti = [...indizi, ...lettere]
 tab('clues', 'id, position, act, title, style, content', tutti.map((x, i) => [x.id, i, x.atto, x.titolo, x.stile, x.contenuto]), 'id')
 tab('clue_guide', 'clue_id, suggested_character, is_key, is_decoy, is_initial, seems, means, involves, warning', tutti.map((x) => {
   const r = righe.get(x.id), s = sensi.get(x.id) ?? [null, null, null]
-  return [x.id, x.per ?? r.chi, r?.chiave ?? false, depistaggi.includes(x.id), x.atto === 1, ...s, avvertenze[x.id] ?? null]
+  return [x.id, x.per ?? r.chi, r?.chiave ?? false, depistaggi.includes(x.id), x.atto === 1, ...s.map(senzaCodici), senzaCodici(avvertenze[x.id] ?? null)]
 }), 'clue_id')
-const corpo = (n) => pulisci(sezione(storia, n).replace(/^## .*\n/, '')).replace(/ {2,}/g, ' ')
+const corpo = (testo, n) => senzaCodici(pulisci(sezione(testo, n).replace(/^## .*\n/, '').replace(/^\| R(\d) /gm, '| $1 '))).replace(/ {2,}/g, ' ')
 tab('narrator_docs', 'id, position, title, body', [
-  ['storia', 1, 'La storia in breve', corpo(1)], ['passato', 2, 'Il passato', corpo(2)], ['notte', 3, 'La notte del delitto', corpo(3)],
-  ['scena', 4, 'La scena del crimine', corpo(4)], ['soluzione', 5, 'Come si risolve', sezione(guida, 2).replace(/^## .*\n/, '').trim()],
-  ['finale', 6, 'Il finale da leggere', corpo(7)],
+  ['storia', 1, 'Premessa da leggere a tutti', corpo(storia, 1)], ['regia', 2, 'Come condurre la serata', corpo(guida, 3)],
+  ['passato', 3, 'Cosa ha fatto Alberto', corpo(storia, 2)], ['notte', 4, 'La notte del delitto', corpo(storia, 3)],
+  ['scena', 5, 'La scena del crimine', corpo(storia, 4)], ['soluzione', 6, 'Come si risolve', corpo(guida, 2)],
+  ['finale', 7, 'Il finale da leggere', corpo(storia, 7)],
 ], 'id')
 out.push('insert into public.deliveries (clue_id, character_id)\n  select clue_id, suggested_character from public.clue_guide where is_initial\non conflict do nothing;', 'commit;', '')
 writeFileSync(new URL('../supabase/seed.sql', import.meta.url), out.join('\n\n'))

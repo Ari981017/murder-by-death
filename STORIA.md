@@ -1,291 +1,327 @@
-# La lettera di mezzanotte: la storia definitiva
+# La lettera di mezzanotte: versione 2
+**Documento riservato alla narratrice. Contiene la soluzione.**
+Revisione narrativa per 13 giocatori, 4 atti, Villa Aurora, Capodanno 2026. Questa versione sostituisce la trama e le schede precedenti; usare insieme a INDIZI.md. Le scene e le prove sono interamente fittizie.
 
-> ⚠️ **Contiene la soluzione. Solo per la narratrice.**
-> Bozza da approvare del 29 dicembre 2026. Sostituisce le schede e la cronologia del kit; i testi degli indizi sono in [`INDIZI.md`](INDIZI.md).
-> 🆕 = dettaglio aggiunto o cambiato rispetto al kit.
+## 1. La premessa da leggere agli invitati (senza spoiler)
 
-## 1. La storia in breve
+Villa Aurora, 31 dicembre 2026. Alberto Moretti, l'autore italiano che ha trasformato ogni sua debolezza in un successo editoriale, ha invitato tredici persone a una cena privata. Figli, ex amanti, collaboratori, rivali: nessuno è qui per caso.
 
-Alberto Moretti, 63 anni, è uno scrittore celebre. Il romanzo che lo ha reso famoso, *L'ultima pagina*, lo ha rubato a Claudia Ferrante. Per non essere scoperto ha messo Claudia contro l'uomo che lei amava, l'editore Marcello Rinaldi.
+Alberto ha annunciato che allo scoccare della mezzanotte presenterà la sua autobiografia e consegnerà a ciascuno una lettera personale. Alcuni aspettano una promessa, altri temono una confessione. Tutti sanno che le parole di Alberto possono cambiare una vita.
 
-A Capodanno 2026 vuole confessare tutto. Marcello scopre che Claudia gli aveva scritto una lettera, mai consegnata, e lo uccide in un momento di rabbia.
+Fuori, una nevicata ha isolato la villa. Dalle 23:00 non c'è segnale cellulare; nella finzione, la villa non dispone di una connessione funzionante. Resta utilizzabile il telefono fisso. I telefoni reali dei giocatori, invece, servono all'app e possono naturalmente usare Internet.
 
-🆕 **L'ironia finale:** Alberto aveva quella lettera con sé e gliel'avrebbe data a mezzanotte. Marcello lo uccide quattordici minuti prima.
+Alle 23:55 Irene trova Alberto morto nello studio. Il fascicolo che doveva presentare è scomparso. Le autorità sono state avvisate, ma i soccorsi non hanno ancora raggiunto la villa. Nessuno deve alterare la scena.
 
-## 2. Il passato
+Prima di mezzanotte, Alberto avrebbe dovuto raccontare una verità. Adesso spetta a voi ricostruirla.
 
-- **2005.** Claudia, esordiente e madre di Elia (7 anni), ha una relazione segreta con Marcello, giovane editore. 🆕 Il padre di Elia se n'era andato prima della sua nascita: Marcello non è suo padre.
-- **Fine 2005.** Claudia fa leggere il manoscritto all'amica Marta, che ne passa una copia ad Alberto in cambio di un aiuto per pubblicare.
-- **Inizio 2006.** Alberto consegna il romanzo a Marcello come proprio. Marcello non riconosce la storia: 🆕 Claudia gli aveva detto che scriveva, ma non gli aveva mai fatto leggere nulla.
-- **2006.** Il libro è un successo e Claudia protesta. Alberto dice a lei che Marcello era d'accordo, e a lui che Claudia vuole rovinarlo per soldi. 🆕 Convince Marcello a non cercarla, "per non peggiorare le cose con gli avvocati". Marta e Laura sanno qualcosa e tacciono.
-- **Autunno 2006.** 🆕 Claudia capisce la verità, scrive a Marcello e affida la lettera ad Alberto, l'unico ancora in contatto con lui. Alberto la tiene e le dice che Marcello non vuole più saperne.
-- **2011.** 🆕 Claudia muore dopo una malattia. Elia ha 13 anni. Marta gli sta vicino, Alberto gli paga gli studi per senso di colpa.
-- **30 dicembre 2026.** Alberto manda a quattro persone le pagine che le riguardano: Vittorio (la villa), Dario (la sceneggiatura), Marta (il manoscritto) e Marcello (il plagio e l'inganno). A Marcello **non** dice della lettera.
+## 2. La verità: cosa Alberto ha fatto
 
-## 3. La notte del 31 dicembre
+Nel 2005 Claudia Ferrante, scrittrice esordiente e madre di Elia (7 anni), si innamorò di Marcello Rinaldi, giovane editore. Claudia aveva raccontato a Marcello il desiderio di pubblicare, senza mostrargli il romanzo. Marcello non è il padre di Elia: l'uomo che lo aveva generato se n'era andato prima della nascita.
 
-🆕 Nevica. La strada è chiusa e **dalle 23:00 i cellulari non hanno più rete**: resta solo il telefono fisso. Questo lo sanno tutti.
+Claudia affidò il manoscritto de *L'ultima pagina* alla sua amica Marta De Luca, perché lo leggesse. Marta lo consegnò di nascosto ad Alberto, che le promise in cambio una pubblicazione. All'inizio del 2006 Alberto consegnò il testo a Marcello come opera propria; Marcello lo pubblicò e il successo salvò i conti della sua casa editrice. Alberto fece versare a Marta un anticipo di 12.000 euro per il suo primo libro: Roberto lo registrò, sapendo che il trattamento era insolito. Marcello non seppe che fosse il prezzo del manoscritto. Roberto aveva anche classificato alcune somme legate alle royalties come consulenze, su richiesta di Alberto, senza pretendere giustificativi.
 
-| Ora | Cosa succede davvero |
+Claudia protestò contro il plagio. Alberto le fece credere che Marcello fosse complice; a Marcello disse invece che Claudia stava tentando di ottenere denaro. Marcello ebbe dei dubbi, ma preferì non approfondire per paura delle conseguenze sul suo editore e sul successo appena ottenuto. Laura, amica di Claudia, si offrì di testimoniare, poi rinunciò quando Alberto minacciò di interrompere gli aiuti ad Alessandro.
+
+Nell'autunno del 2006 Claudia capì che Marcello era stato ingannato. Scrisse una lettera per lui, la sigillò e la affidò ad Alberto, allora l'unico dei due ancora in contatto con lui. Alberto non la consegnò: preservare il loro rancore significava conservare il proprio segreto. Disse a Claudia che Marcello le aveva rifiutato ogni contatto. Nel 2011 Claudia morì dopo una malattia, ed Elia, tredicenne, venne accolto da Marta, mentre Alberto finanziò i suoi studi. Marcello gli offrì più tardi occasioni di lavoro, senza spiegare la sua vicinanza alla famiglia.
+
+Intanto Alberto occupava Villa Aurora: Vittorio, in difficoltà economiche, gli aveva ceduto la propria quota confidando in una promessa privata di restituzione mai rispettata. Roberto aveva assistito alla firma. Elena costruì la fondazione sulla fama e sui proventi dell'autore, senza conoscere inizialmente l'origine del libro.
+
+Nel 2024 Alessandro, sommerso dai debiti, vendette a un antiquario anche una copia del dattiloscritto di Claudia ritrovata in archivio. Elia la acquistò, trovando per la prima volta una prova materiale dell'ingiustizia. Adele aveva letto pubblicamente un brano di Claudia nel 2005 e conservava una registrazione di quell'evento.
+
+Nel 2026 Dario scrisse *La città senza ombre*, ispirata alle confidenze di Elia: un padre prende possesso delle storie altrui. Alberto capì che l'opera avrebbe reso riconoscibili le sue colpe e pretese di firmarla. Irene preparò la bozza su suo ordine. Dario si oppose con l'appoggio di Giulio, desideroso di liberarsi dai vincoli del suo vecchio contratto. Irene, frustrata dall'appropriazione del proprio lavoro nell'autobiografia, cominciò a passare materiali a Pietro. Il biografo vendette una promessa di esclusiva a due editori, rischiando di perdere denaro e reputazione.
+
+Contemporaneamente Elena stava trattando una separazione, aveva trasferito fondi su un conto personale e aveva scoperto che le royalties contestabili finanziavano parte della fondazione. Laura e Roberto si erano riavvicinati. Adele, ex amante di Alberto, aveva iniziato una relazione con Giulio; temeva che l'autobiografia esponesse particolari della sua vita privata e aveva predisposto una diffida. Giulio le nascondeva anche i propri problemi professionali ed economici. Alessandro, oltre ai 280.000 euro di debiti, aveva usato una firma non autorizzata del padre su una richiesta di credito: Giulio, a cui doveva 40.000 euro, ne aveva conservato una copia dopo averla vista fra i documenti di garanzia. Marcello conosceva invece le vendite dei manoscritti.
+
+### Perché proprio Capodanno
+
+Il 29 dicembre Elia aveva già preparato una denuncia pubblica per il 2 gennaio. Alberto sapeva che non avrebbe potuto fermarla. Decise di anticiparla con un'autobiografia in cui ammettere alcune colpe, minimizzarne altre e presentarsi come un uomo che aveva scelto volontariamente di restituire la verità. Non era una redenzione pura: voleva ancora decidere chi avrebbe saputo cosa, in che ordine e con quali parole.
+
+Il 30 dicembre inviò estratti riservati a Dario, Vittorio, Marta e Marcello, limitati ai rispettivi torti. A Marcello rivelò il plagio e la manipolazione, non l'esistenza della lettera. Gli altri ospiti accettarono l'invito per difendere la propria posizione o ottenere qualcosa da lui. La sera stessa annunciò che avrebbe consegnato tredici lettere e mostrato a tutti l'ultima versione dell'autobiografia a mezzanotte. La busta originale di Claudia, ancora sigillata, era nella sua giacca: questa volta intendeva consegnarla personalmente a Marcello.
+
+## 3. La notte: cronologia riservata
+
+| Ora | Verità |
 |---|---|
-| 20:30 | Arrivano gli ospiti |
-| 21:00 | Alberto annuncia l'autobiografia e le tredici lettere |
-| 21:20 | Alessandro litiga con lui per il testamento. Poi Alberto strappa una vecchia bozza |
-| 22:00 | Marta discute con lui del plagio |
-| 22:10 | Laura beve un whisky nello studio e lascia il bicchiere |
-| 22:48 | Giulio e Marcello si scrivono |
-| 23:05 | Elia affronta Alberto |
-| 23:14 | 🆕 Elia torna alla porta per riprovare a parlargli, ma non entra. Giulio, che fotografa la villa, lo riprende |
-| 23:20 | Vittorio entra nello studio dal giardino, con le scarpe bagnate di neve |
-| 23:25 | Irene passa a Pietro una vecchia copia dell'autobiografia |
-| 23:34 | Dario vede Alberto aggiungere l'ultimo passaggio |
-| 23:37 | Irene consegna l'unica copia aggiornata. Alberto è vivo |
-| 23:40 | Marcello entra nello studio |
-| **23:46** | Marcello legge l'ultima pagina e scopre che esisteva una lettera. 🆕 Alberto gli dice: «A mezzanotte avrai tutto». Lui la crede l'ennesima manipolazione e lo colpisce |
-| 23:49 | Prende il fascicolo, ma una pagina resta a terra. Perde un gemello. 🆕 Nasconde i fogli dietro i libri della sala lettura |
-| 23:50 | Alessandro lascia l'archivio |
-| 23:51 | Marcello, Alessandro e Giulio sono al camino. A Marcello sfugge la frase sulla lettera; Pietro la sente |
-| 23:55 | Irene trova il corpo |
-| Subito dopo | Si chiamano i soccorsi dal telefono fisso, ma la neve li blocca |
+| 20:30 | Arrivo degli ospiti. |
+| 21:00 | Alberto annuncia autobiografia e tredici lettere, custodite separatamente. |
+| 21:20 | Alessandro litiga sul testamento; poco dopo Alberto strappa la vecchia bozza. |
+| 22:00 | Marta affronta Alberto sul manoscritto e sul rischio che Elia scopra il tradimento. |
+| 22:10 | Laura beve un whisky con Alberto nello studio; lascia il bicchiere. |
+| 22:48–22:54 | Giulio e Marcello si scrivono sul contratto. |
+| 23:00 | I cellulari perdono segnale e la connessione della villa non funziona. |
+| 23:05 | Elia affronta Alberto sulla denuncia. |
+| 23:14 | Elia torna alla porta dello studio, non entra; una fotografia di Giulio lo riprende. |
+| 23:20 | Vittorio entra dal giardino per reclamare la villa. La fotografia sulla scrivania è ancora integra. |
+| 23:25 | Irene consegna a Pietro una versione precedente dell'autobiografia, senza l'inserto finale. |
+| 23:34 | Dario vede Alberto aggiungere un passaggio nuovo, senza leggerlo. |
+| 23:37 | Irene consegna nello studio l'unica stampa dell'inserto finale, nuova versione, senza leggerlo. Alberto è vivo. |
+| 23:37–23:50 | Alessandro e Marta sono nell'archivio/biblioteca comunicanti: entrambi cercano carte e si vedono per tutta la ricerca. Tengono nascosta la collaborazione. |
+| 23:40 | Marcello entra nello studio per confrontarsi con Alberto. |
+| 23:41–23:45 | Laura e Roberto sono insieme in sala musica. |
+| 23:37–23:43 | Adele e Giulio sono insieme nella saletta musica. |
+| 23:43–23:55 | Una ripresa fissa del brindisi, preparata per il montaggio di Giulio, lo mostra in salone senza interruzioni; la camera mostra anche Irene alle 23:47. |
+| 23:42–23:45 | Dario ed Elia discutono del film nel salone piccolo; poi si separano. |
+| 23:46 | Marcello legge il nuovo inserto, scopre la lettera mai consegnata, affronta Alberto e lo colpisce mortalmente con il premio letterario. |
+| 23:49 | Marcello nasconde il fascicolo in sala lettura. Una pagina lacerata resta nello studio, così come un gemello. Adele, dal corridoio, vede un uomo entrare in sala lettura con delle carte e uscirne a mani vuote: giacca scura e papillon nero, il volto non lo vede. |
+| 23:50 | Marta e Alessandro lasciano insieme l’archivio e raggiungono il salone; Marta lo vede raggiungere il camino. Poco prima delle 23:51 entra anche Marcello, da solo. |
+| 23:51 | Selfie al camino con Marcello, Alessandro e Giulio. Da questo momento il filmato mostra tutti e tre fino alla scoperta. Pietro, di spalle, sente un uomo ripetere una frase insolita appena scritta nell'inserto. |
+| 23:55 | Irene trova il corpo. Dopo la scoperta, tutti sono radunati; le lettere vengono recuperate dalla loro cartellina separata. |
+| Dopo | Telefonata ai soccorsi; la narratrice coordina l'indagine senza far toccare la scena. |
 
-### Dov'erano tutti tra le 23:40 e le 23:50
+### Dove sono i tredici tra le 23:40 e le 23:50
 
-| Persona | Dove | Chi può confermarlo |
+| Personaggio | Dove è davvero | Alibi e limiti |
 |---|---|---|
-| Marcello | **Studio**, poi sala lettura | Nessuno: dice che telefonava |
-| Alessandro | Archivio | Marta ha sentito i rumori, Adele lo ha visto lì vicino |
-| Marta | Biblioteca | Nessuno |
-| Roberto e Laura | Sala musica, fino alle 23:45 circa | L'uno per l'altra |
-| Adele e Giulio | Saletta musica, fino alle 23:43 | L'uno per l'altra |
-| Adele, dopo | Corridoio, poi salone | Nessuno |
-| Giulio, dopo | Salone grande | Le sue foto |
-| Dario ed Elia | Salone piccolo, dalle 23:42 alle 23:45 circa | L'uno per l'altro |
-| Irene | Tra cucina e salone | Una foto alle 23:47 |
-| Elena | La sua camera | 🆕 Nessuno: ha sentito rumori nella stanza accanto |
-| Vittorio | Camera degli ospiti | 🆕 Elena ha sentito i rumori, ma non sa chi fosse |
-| Pietro | Camere degli invitati | Nessuno |
+| Alessandro | Archivio/biblioteca | Marta lo vede dalle 23:37 fino al salone; entrambi nascondono perché erano lì. |
+| Dario | Salone piccolo, poi da solo | Elia conferma soltanto fino alle 23:45. |
+| Vittorio | Camera ospiti | Elena sente rumori nella stanza accanto, non identifica chi. |
+| Marcello | Studio, poi sala lettura | Dice di aver telefonato; in realtà nessuno può confermarlo. |
+| Roberto | Sala musica, poi salone | Laura conferma fino alle 23:45. |
+| Elia | Salone piccolo, poi da solo | Dario conferma soltanto fino alle 23:45. |
+| Pietro | Camere invitati | Nessun testimone; vecchia autobiografia in suo possesso. |
+| Giulio | Saletta fino alle 23:43, poi salone | Adele dalle 23:37, filmato continuo poi fino alla scoperta. |
+| Elena | Camera personale | Nessun testimone diretto; rumori accanto. |
+| Laura | Sala musica, poi salone | Roberto conferma fino alle 23:45. |
+| Irene | Cucina e salone | Visibile nel video alle 23:47, non per tutto il periodo. |
+| Marta | Archivio/biblioteca | Alessandro la vede dalle 23:37 fino al salone. |
+| Adele | Saletta fino alle 23:43, poi corridoio e salone | Giulio conferma prima; osservazione P32 dopo. |
 
-La musica del salone copriva le voci: nessuno ha sentito la lite.
+Non usare un movente debole o un alibi parziale come prova di innocenza. La finestra dimostrabile dai giocatori è dopo le 23:37 e prima delle 23:55; l'ora 23:46 è verità della narratrice, non informazione pubblica.
 
-## 4. La scena del crimine (visibile a tutti)
+## 4. Scena del crimine: mostrare a tutti
 
-Alberto è a terra accanto alla scrivania, colpito alla testa. Il fascicolo dell'autobiografia è sparito.
+Alberto è accanto alla scrivania; il premio letterario è vicino, il fascicolo non c'è. Una fotografia del 2005, in una cornice danneggiata, è caduta. Le carte nella stanza non vengono toccate dai giocatori: gli indizi sono consegnati dalla narratrice.
 
-| | Cosa si vede | Verità (solo narratrice) |
+| Riferimento | Oggetto pubblico | Verità riservata |
 |---|---|---|
-| R1 | Un gemello argentato, senza incisioni | È di Marcello |
-| R2 | Impronte bagnate vicino alla portafinestra | Di Vittorio, alle 23:20 |
-| R3 | Un bicchiere di whisky con tracce di rossetto | Di Laura, alle 22:10 |
-| R4 | Un vecchio testamento strappato nel cestino | Lo ha strappato Alberto |
-| R5 | Un cassetto aperto e carte fuori posto | Marcello cercava la lettera |
-| R6 | Una foto del 2005 con la cornice rotta | Caduta durante la lite |
-| R7 🆕 | **L'arma:** il premio di bronzo vinto con *L'ultima pagina*, ripulito | Usato da Marcello. Fa pensare anche a Elia e Marta |
+| R1 | Gemello argentato senza incisioni | Di Marcello; esemplari identici anche di Giulio e di Alberto, indossati da Alessandro. |
+| R2 | Impronte umide presso portafinestra | Vittorio, durante il suo precedente ingresso. |
+| R3 | Bicchiere di whisky con rossetto | Laura, visita delle 22:10. |
+| R4 | Vecchia bozza di testamento strappata nel cestino | Strappata da Alberto dopo la lite con Alessandro; la natura della bozza è chiarita da P08. |
+| R5 | Cassetto aperto e carte in disordine | Marcello cercava la lettera. |
+| R6 | Foto di gruppo del 2005, cornice rotta | Foto distinta dallo scatto P01; caduta durante la discussione con Marcello. |
+| R7 | Premio letterario in bronzo de L'ultima pagina | Oggetto responsabile della morte, ma non attribuibile a nessuno soltanto osservandolo. |
 
-## 5. Gli intrecci principali
+## 5. Regole per le schede e il ruolo
 
-Cinque storie tengono insieme tutti. L'omicidio nasce dalla prima, ma ognuna basta a far sospettare qualcuno.
-
-1. **Il libro rubato:** Claudia, Marta, Marcello, Elia, Laura, Adele. Ognuno ne conosce un pezzo e nessuno la storia intera. 🆕 Il dattiloscritto che ha aperto gli occhi a Elia glielo ha venduto, senza saperlo, Alessandro.
-2. **L'eredità e la villa:** Alessandro, Vittorio, Elena, Laura, Roberto. La fondazione di Elena si prenderebbe la parte di Alessandro e la casa di Vittorio.
-3. **Il film di Dario:** Dario, Giulio, Elia, Elena, Irene. Alberto stava rifacendo al figlio ciò che aveva fatto a Claudia.
-4. **I segreti in vendita:** Pietro, Irene, Elena, Marta. Chi controlla i documenti controlla gli altri.
-5. **Gli amori nascosti:** Roberto e Laura, Giulio e Adele, Marcello e Claudia. Le prime due coppie hanno un alibi che le smaschera; la terza è il movente.
-
-## 6. Le schede
-
-La parte *Pubblico* è quella che tutti leggono nell'elenco dei personaggi. Il resto lo vede solo il giocatore.
-
-**Regola per tutti:** puoi tacere o mentire sui tuoi segreti e spostamenti, ma non inventare prove né negare il testo di un indizio mostrato.
+La parte **Pubblico** va nell'elenco giocatori. Tutto il resto è privato. Ogni personaggio può mentire sulle proprie azioni, tacere, chiedere spiegazioni o negoziare; non può inventare materiali, modificare una prova, impedire alla narratrice di inviarla o dichiarare falsamente di possedere una prova ufficiale. Le missioni sono obiettivi di interpretazione, non condizioni per vincere. L'assassino non deve essere costretto a confessare. La narratrice può rendere collettiva un'informazione imprescindibile se il suo destinatario non la condivide.
 
 ### Alessandro Moretti, 36 anni, il figlio maggiore
-- **Pubblico:** imprenditore elegante e impulsivo, figlio di Alberto e Laura.
-- **La tua storia:** Sei cresciuto pensando che tutto questo sarebbe stato tuo. Hai aperto tre aziende e le hai chiuse tutte, ogni volta senza dirlo a tuo padre. Per tirare avanti hai cominciato a vendere le sue vecchie carte a un antiquario. Tra queste c'era un dattiloscritto del 2005 che non sembrava nemmeno suo: non ci hai fatto caso.
-- **Il tuo segreto:** hai 280.000 euro di debiti e hai venduto di nascosto manoscritti di tuo padre. Marcello lo sa. **Non hai ucciso Alberto.**
-- **La tua notte:** alle 21:20 hai litigato con lui per il testamento. Dalle 23:40 alle 23:50 frugavi in archivio per trovare la nuova bozza. Alle 23:51 eri al camino con Marcello e Giulio: qualcuno ha parlato, ma con la musica non hai capito chi né cosa. Indossi i gemelli di tuo padre. Puoi dire che eri in camera.
+- **Pubblico:** Imprenditore elegante e impulsivo, figlio di Alberto e Laura. Apparentemente abituato a ottenere tutto.
+- **La tua storia:** Hai tentato tre attività diverse, nessuna ha retto. La villa e l'eredità erano la tua ultima certezza. Vendendo alcune carte di Alberto per tirare avanti, hai consegnato a un antiquario un dattiloscritto del 2005; non ne conoscevi l'autrice. Alberto ti considera un fallimento, ma tu vorresti una sola volta non dovergli chiedere aiuto.
+- **Il tuo segreto:** Hai 280.000 euro di debiti, hai venduto carte di tuo padre e hai usato una sua firma senza autorizzazione su una richiesta di credito. Giulio ha una copia della richiesta e ti ha prestato 40.000 euro; Marcello conosce le vendite delle carte. **Non hai ucciso Alberto.**
+- **La tua notte:** Alle 21:20 hai litigato sul testamento. Dalle 23:37 alle 23:50 cercavi la bozza più recente in archivio: Marta era lì con te, cercava altre carte. Vi siete tenuti reciprocamente d'occhio, ma non vuoi raccontarlo perché dovresti ammettere cosa cercavi. Avete raggiunto il salone insieme. Alle 23:51 eri al camino con Marcello e Giulio; eri distratto dalla musica. Indossi i gemelli di Alberto. Puoi inizialmente dire che eri in camera.
 - **I tuoi legami:**
-  - **Laura:** tua madre, ti ha sempre coperto. Con lei puoi essere sincero.
-  - **Dario:** il figlio perfetto. Lo invidi, ma non lo odi.
-  - **Marcello:** ha scoperto le vendite e non ti ha denunciato. Non sai cosa voglia in cambio.
-  - **Giulio:** ti ha prestato 40.000 euro e li rivuole.
-  - **Elena:** dirige la fondazione che prenderebbe la tua eredità.
-  - **Vittorio:** tuo zio, l'unico che ce l'ha con Alberto quanto te.
-  - **Roberto:** amico di famiglia, sempre accanto a tua madre. Forse troppo.
-- **Missioni:** convinci due persone che il testamento è ingiusto. Scopri da Vittorio cosa sa della villa.
+  - **Laura:** Tua madre ti protegge, ma non conosce l'intera situazione.
+  - **Dario:** Tuo fratello, apparentemente il favorito.
+  - **Marcello:** Conosce le vendite; non sai come abbia ottenuto le ricevute.
+  - **Giulio:** Gli devi denaro e una spiegazione.
+  - **Vittorio:** Potrebbe essere un alleato contro il trasferimento della villa.
+  - **Elena:** Temi che la fondazione assorba la tua eredità.
+  - **Marta:** Può confermare la tua presenza, ma rischia anche lei di essere smascherata.
+  - **Roberto:** È troppo vicino a tua madre.
+- **Missioni:** Ottieni da Giulio che non diffonda la richiesta di credito prima di averti ascoltato. Ricostruisci con Vittorio quale parte della villa è contestata. Ottieni da Marta una conferma del tuo alibi senza costringerla a tradirsi.
 
 ### Dario Moretti, 25 anni, il figlio prediletto
-- **Pubblico:** aspirante sceneggiatore, ironico e sensibile, figlio di Alberto ed Elena.
-- **La tua storia:** Hai scritto per tre anni una sceneggiatura su un uomo che ruba la vita agli altri. Volevi farla leggere a tuo padre per renderlo fiero. Lui l'ha trovata bellissima, e ha deciso di firmarla. Da allora non sai più se gli vuoi bene.
-- **Il tuo segreto:** tuo padre voleva firmare la tua sceneggiatura e tu hai minacciato di denunciarlo. Il 30 dicembre ti ha mandato una pagina in cui lo ammetteva. Hai contattato Giulio di nascosto. **Non hai ucciso Alberto.**
-- **La tua notte:** alle 23:34 hai visto tuo padre scrivere. Dalle 23:42 alle 23:45 circa eri con Elia nel salone piccolo, a preparare la presentazione del film. Poi eri solo.
+- **Pubblico:** Aspirante sceneggiatore, ironico, sensibile. Figlio di Alberto ed Elena.
+- **La tua storia:** Hai scritto La città senza ombre, un film ispirato anche a ciò che hai saputo da Elia sulla sua famiglia. Alberto prima ha apprezzato il progetto, poi ha preteso di firmarlo. Il successo che tutti pensano tu debba a lui era la cosa da cui volevi liberarti.
+- **Il tuo segreto:** Il film contiene elementi riconoscibili del caso Claudia. Hai minacciato di rendere pubbliche le bozze e far saltare il contratto. Alberto ti ha mandato un estratto ammettendo la pretesa. **Non hai ucciso Alberto.**
+- **La tua notte:** Alle 23:34 hai visto Alberto aggiungere un passaggio all'autobiografia, senza leggerlo. Dalle 23:42 alle 23:45 eri con Elia nel salone piccolo; poi sei rimasto solo.
 - **I tuoi legami:**
-  - **Elena:** tua madre, farebbe qualsiasi cosa per te. A volte ti spaventa.
-  - **Elia:** il tuo migliore amico: ha disegnato le scene del film. Vi capite, perché Alberto ha derubato tutti e due.
-  - **Giulio:** vuole recitare nel tuo film.
-  - **Irene:** siete amici, ma da qualche giorno ti evita.
-  - **Alessandro:** tuo fratello ti tratta da rivale. Tu vorresti solo un fratello.
-  - **Adele:** la vorresti nel tuo film, ma tua madre non la sopporta.
-- **Missioni:** fatti riconoscere come autore da due persone. 🆕 Scopri chi sapeva che tuo padre voleva rubarti la sceneggiatura.
+  - **Elena:** Ti protegge, non sai a quale prezzo.
+  - **Elia:** È il tuo migliore amico e ha illustrato il film.
+  - **Irene:** Ha preparato contratti per Alberto e ultimamente ti evita.
+  - **Giulio:** Vuole il ruolo principale e teme il vecchio contratto.
+  - **Alessandro:** Ti considera un rivale.
+  - **Adele:** Sarebbe perfetta per il film.
+- **Missioni:** Ottieni da Irene conferma scritta o verbale della bozza di contratto. Chiedi a Giulio di scegliere ufficialmente il tuo progetto. Decidi con Elia se raccontare l'origine reale del film davanti agli altri.
 
 ### Vittorio Moretti, 59 anni, il fratello dimenticato
-- **Pubblico:** ex imprenditore orgoglioso, fratello minore di Alberto.
-- **La tua storia:** Da ragazzi tu e Alberto avevate promesso di non vendere mai Villa Aurora. Poi la tua azienda fallì e lui si offrì di aiutarti: in cambio di pochi soldi ti fece firmare la cessione della tua metà. Da allora in questa casa entri solo da invitato.
-- **Il tuo segreto:** 🆕 anni fa, pieno di debiti, hai ceduto ad Alberto la tua quota della villa per pochi soldi. Ora la rivuoi. Il 30 dicembre ti ha scritto che avevi ragione. **Non hai ucciso Alberto.**
-- **La tua notte:** alle 23:20 sei entrato nello studio dal giardino e avete litigato. Tra le 23:40 e le 23:50 cercavi vecchi documenti nella camera degli ospiti, da solo.
+- **Pubblico:** Ex imprenditore orgoglioso, fratello minore di Alberto; considera Villa Aurora la propria casa.
+- **La tua storia:** Da ragazzi avevate giurato di conservare la villa di famiglia. Quando l'azienda fallì, Alberto ti convinse a cedergli la quota per poco denaro. Ti promise privatamente che l'avresti riavuta, ma non mantenne la promessa.
+- **Il tuo segreto:** Hai conservato un foglio con quella promessa e hai iniziato a contestare la cessione. Il 30 dicembre Alberto ti ha ammesso almeno parte dell'ingiustizia. Hai paura che i documenti di famiglia vengano trasferiti alla fondazione. **Non hai ucciso Alberto.**
+- **La tua notte:** Alle 23:20 sei entrato nello studio dal giardino; hai litigato e hai visto foto e bicchiere sulla scrivania. Tra le 23:40 e le 23:50 cercavi carte nella camera ospiti, da solo. Anni fa vedesti Claudia con un uomo da lontano.
 - **I tuoi legami:**
-  - **Laura:** sa in che stato eri quando firmasti.
-  - **Roberto:** fece da testimone alla firma. Non ti ha mai guardato negli occhi da allora.
-  - **Elena:** vuole intestare la villa alla fondazione. Se ci riesce, l'hai persa.
-  - **Alessandro:** tuo nipote, un possibile alleato.
-  - **Marta:** sapete entrambi di aver ricevuto un messaggio di scuse da Alberto.
-- **Missioni:** ottieni da Laura una testimonianza sulla villa. Convinci due persone ad appoggiarti.
+  - **Roberto:** Testimoniò alla cessione.
+  - **Laura:** Sa come stavi allora.
+  - **Elena:** Dirige la fondazione.
+  - **Alessandro:** Potrebbe appoggiare la causa.
+  - **Marta:** Ha ricevuto un estratto come te.
+- **Missioni:** Ottieni la conferma di Roberto o Laura sulle circostanze della firma. Confrontati con Elena sul destino della villa. Stringi con Alessandro un accordo per far esaminare le carte senza falsificarle o nasconderle.
 
 ### Marcello Rinaldi, 52 anni, l'editore
-- **Pubblico:** colto e diplomatico, editore storico di Alberto. Ha aiutato Elia nel lavoro.
-- **La tua storia:** Claudia è stata l'unica donna che hai amato. Quando il libro uscì, Alberto ti disse che lei voleva soldi e uno scandalo, e tu gli credesti. Quando morì non andasti al funerale. Da allora aiuti suo figlio Elia, senza dirgli perché.
-- **Il tuo segreto:** **SEI L'ASSASSINO.** Nel 2005 amavi Claudia. Per vent'anni hai creduto che ti avesse accusato per soldi. Il 30 dicembre Alberto ti ha scritto che era una menzogna sua.
-- **La tua notte:** alle 23:40 sei entrato nello studio. Sull'ultima pagina hai letto di una lettera mai consegnata e hai capito che Claudia ti aveva scritto. Alberto ha detto «A mezzanotte avrai tutto»; non gli hai creduto e lo hai colpito con il premio di bronzo. Hai preso il fascicolo e l'hai nascosto dietro i libri della sala lettura. Una pagina è rimasta nello studio e hai perso un gemello. Alle 23:51, al camino, ti è sfuggita ad alta voce una frase su "una lettera che non arriva": non sai chi l'abbia sentita.
-- **Il tuo alibi:** eri in sala lettura per una telefonata di lavoro. È falso, e i cellulari non avevano rete: puoi cambiare versione se ti conviene.
+- **Pubblico:** Editore colto, diplomatico, storico socio di Alberto; ha dato lavoro a Elia.
+- **La tua storia:** Claudia era l'unica donna che hai amato davvero. Alberto ti fece credere che lei volesse usare la vostra relazione per uno scandalo. Avevi dei dubbi, eppure preferisti credere all'autore che aveva salvato la tua casa editrice. Sei rimasto vicino a Elia senza dirgli il perché. Il 30 dicembre Alberto ti ha finalmente ammesso il plagio e le menzogne.
+- **Il tuo segreto:** **SEI L'ASSASSINO.** Non sapevi che Claudia ti avesse scritto. Hai scoperto la lettera leggendo il nuovo inserto nello studio. Alberto ti ha detto che a mezzanotte avresti avuto tutto. La rabbia per la manipolazione, il rimorso per la tua scelta e vent'anni perduti hanno avuto il sopravvento. Hai ucciso Alberto.
+- **La tua notte:** Sei entrato alle 23:40; intorno alle 23:46 lo hai colpito con il suo premio. Hai cercato la lettera senza trovarla, preso il fascicolo e nascosto i fogli dietro i libri della sala lettura. Una pagina si è lacerata e un gemello è rimasto nello studio. Al camino, alle 23:51, hai ripetuto a bassa voce la frase insolita «Non il libro: una porta fatta di carta che non si è mai aperta». Non sai chi ti abbia sentito.
+- **Il tuo alibi:** Cercavi di fare una telefonata in sala lettura. Sai che la rete era interrotta: puoi correggere la versione, ma non negare un documento autentico.
 - **I tuoi legami:**
-  - **Elia:** il figlio di Claudia. Gli dai lavoro da anni e non sopporteresti di perdere la sua stima.
-  - **Marta:** pubblicasti il suo primo romanzo. Ti tratta con freddezza e non hai mai capito perché.
-  - **Alessandro:** sai che vende le carte del padre. È un'arma, se ti serve.
-  - **Irene:** le hai offerto un posto in casa editrice: si fida di te.
-  - **Roberto:** lavorate insieme da vent'anni e sa che Claudia aveva qualcuno.
-  - **Giulio:** insiste per cambiare contratto: stasera l'hai rimandato.
-- **Missioni:** non farti scoprire. Fai emergere due segreti veri di altri. Conserva la fiducia di Elia.
+  - **Elia:** È il motivo per cui vorresti evitare uno scandalo.
+  - **Marta:** Ti ritiene complice del plagio.
+  - **Alessandro:** Ti teme per le vendite.
+  - **Irene:** Si fida di te grazie a un'offerta di lavoro.
+  - **Roberto:** Conosceva i conti.
+  - **Giulio:** Ti chiede di sciogliere un contratto.
+- **Missioni:** Mantieni credibile la tua versione senza inventare prove. Fai emergere due segreti autentici, anche usando informazioni che possiedi. Cerca di conservare la fiducia di Elia o spiegargli il tuo rapporto con Claudia senza confessare necessariamente il delitto.
 
 ### Roberto Valenti, 63 anni, il migliore amico
-- **Pubblico:** consulente in pensione, affabile e ironico. Amico di Alberto dall'università.
-- **La tua storia:** Tu e Alberto vi conoscete dall'università: lui brillava, tu gli tenevi i conti. Negli anni Novanta ti innamorasti di sua moglie. Lui lo capì e non disse mai nulla, ma da allora ogni favore che ti chiedeva era un ordine.
-- **Il tuo segreto:** hai avuto una relazione con Laura quando era sposata con Alberto, e vi siete riavvicinati. 🆕 Facevi la contabilità della casa editrice. Sapevi che Claudia aveva un amore segreto, ma non con chi. **Non hai ucciso Alberto.**
-- **La tua notte:** dalle 23:41 alle 23:45 circa eri con Laura in sala musica. 🆕 Dalla saletta accanto venivano le voci di una coppia. Puoi dire che eri solo.
+- **Pubblico:** Consulente in pensione, affabile e ironico; storico amico di Alberto dall'università.
+- **La tua storia:** Alberto brillava, tu mettevi ordine nei suoi conti. Dopo il matrimonio con Laura ti innamorasti di lei e non avete mai smesso di cercarvi. Alberto trasformò quel segreto in un modo per ottenere favori.
+- **Il tuo segreto:** Hai una relazione con Laura. Registrasti il pagamento di 12.000 euro a Marta e classificasti alcune somme legate alle royalties come consulenze senza chiedere i giustificativi. Sapevi che Claudia amava qualcuno, non conoscevi il nome. **Non hai ucciso Alberto.**
+- **La tua notte:** Tra le 23:41 e le 23:45 eri con Laura in sala musica; udivi una coppia nella stanzetta vicina. Poi sei tornato in salone.
 - **I tuoi legami:**
-  - **Laura:** l'amore della tua vita. Questa volta vorresti non nasconderti.
-  - **Vittorio:** facesti da testimone quando cedette la villa. Sapevi che era un'ingiustizia.
-  - **Marta:** nel 2006 registrasti tu i 12.000 euro che la casa editrice le pagò su richiesta di Alberto. Ti sembrò strano.
-  - **Alessandro:** non sa di te e sua madre.
-  - **Marcello:** vecchio collega, sempre gentile e sempre un po' triste.
-- **Missioni:** proteggi il segreto di Laura. Raccogli due racconti sul passato di Claudia.
+  - **Laura:** È la persona che vuoi proteggere.
+  - **Vittorio:** Sa che eri presente alla firma.
+  - **Marta:** Teme il registro.
+  - **Marcello:** Era tuo collega e non conosceva il vero scopo dell'anticipo.
+  - **Alessandro:** Ignora la relazione con sua madre.
+- **Missioni:** Ottieni da Marta una spiegazione dei 12.000 euro. Decidi se sostenere Vittorio ammettendo la tua responsabilità. Concorda con Laura se rivelare il vostro alibi.
 
 ### Elia Ferrante, 28 anni, il figlioccio
-- **Pubblico:** illustratore riservato. 🆕 Figlio di Claudia Ferrante, scrittrice morta nel 2011. Alberto gli ha pagato gli studi.
-- **La tua storia:** Tua madre scriveva di notte, in cucina, e diceva che un giorno avresti letto tutto. Morì quando avevi 13 anni. Due anni fa un antiquario ti ha venduto un suo dattiloscritto: era il romanzo più famoso di Alberto. Sulla ricevuta il venditore risulta «Moretti», e tu pensi sia stato lui.
-- **Il tuo segreto:** hai scoperto che *L'ultima pagina* l'ha scritta tua madre. Hai minacciato Alberto e preparavi una denuncia pubblica. **Non hai ucciso Alberto.**
-- **La tua notte:** alle 23:05 lo hai affrontato. Alle 23:14 sei tornato alla porta, ma non sei entrato. Dalle 23:42 alle 23:45 circa eri con Dario nel salone piccolo. Poi eri solo.
+- **Pubblico:** Illustratore riservato, figlio della scrittrice Claudia Ferrante, morta nel 2011; Alberto gli ha pagato gli studi.
+- **La tua storia:** Tua madre scriveva di notte. Nel 2024 hai ritrovato presso un antiquario il suo romanzo, identico al libro che rese Alberto famoso. Marta ti ha cresciuto e Marcello ti ha aperto molte porte, ma non sai che ruolo abbiano avuto.
+- **Il tuo segreto:** Hai predisposto una denuncia pubblica per il 2 gennaio e hai minacciato Alberto. Con Dario hai raccontato parte della vicenda nel suo film. Sulla ricevuta compare solo «Moretti» e non sai chi vendette il dattiloscritto. **Non hai ucciso Alberto.**
+- **La tua notte:** Alle 23:05 hai discusso con Alberto. Alle 23:14 sei tornato davanti alla porta senza entrare. Eri con Dario fino alle 23:45, poi da solo.
 - **I tuoi legami:**
-  - **Marta:** era la migliore amica di tua madre e ti ha cresciuto. Ti fidi ciecamente di lei.
-  - **Marcello:** ti ha dato il primo lavoro. Quando nomini tua madre cambia discorso.
-  - **Laura:** è stata la tua maestra alle elementari e parlava spesso con tua madre.
-  - **Dario:** il tuo migliore amico.
-  - **Giulio:** è diventato famoso recitando le parole di tua madre.
-  - **Irene:** le hai chiesto le carte del 2005 e ha detto che non c'erano. Non le hai creduto.
-  - **Adele:** ti osserva da lontano, come se volesse dirti qualcosa.
-- **Missioni:** fai riconoscere a due persone il talento di tua madre. Scopri chi diede il manoscritto ad Alberto.
+  - **Marta:** È come una madre.
+  - **Marcello:** È il tuo mentore.
+  - **Laura:** Conosceva Claudia.
+  - **Dario:** È il tuo migliore amico.
+  - **Irene:** Negò di avere le carte del 2005.
+  - **Adele:** Lesse in pubblico un testo di tua madre.
+  - **Giulio:** Deve la fama al lavoro di Claudia.
+- **Missioni:** Scopri chi vendette il dattiloscritto. Unisci il tuo originale a una prova indipendente. Affronta chi tradì Claudia e decidi se riconoscerne il rimorso o rendere tutto pubblico.
 
 ### Pietro Gentile, 38 anni, il biografo
-- **Pubblico:** giornalista curioso e opportunista. Intervista Alberto da due anni.
-- **La tua storia:** Da giovane giornalista denunciasti uno scandalo vero e perdesti il posto. Da allora hai deciso che la verità si vende. Ti hanno pagato per scrivere la vita ufficiale di Alberto, ma quella interessante è l'altra.
-- **Il tuo segreto:** Irene ti passa documenti e tu li vendi a un editore concorrente. Alberto l'aveva scoperto. **Non hai ucciso Alberto.**
-- **La tua notte:** alle 23:25 hai ricevuto una vecchia copia dell'autobiografia, senza le ultime novità. Durante il delitto la leggevi nelle camere degli invitati, da solo. Alle 23:51 eri in salone.
+- **Pubblico:** Giornalista ambizioso che da due anni intervista Alberto.
+- **La tua storia:** Dopo aver perso un lavoro per un'inchiesta, hai scoperto quanto valgono i segreti altrui. Sei stato assunto per scrivere la vita ufficiale di Alberto, ma hai contrattato anche una storia alternativa.
+- **Il tuo segreto:** Hai promesso materiale esclusivo a due editori e ricevuto un anticipo da uno dei due. Irene è la tua fonte e le hai promesso credito, senza inserirlo nell'accordo. Alberto lo sapeva e minacciava di denunciarti. **Non hai ucciso Alberto.**
+- **La tua notte:** Alle 23:25 Irene ti ha dato una versione precedente del fascicolo. L'hai letta nelle camere invitati da solo. Alle 23:51, vicino al camino e rivolto altrove, hai udito una voce maschile pronunciare una frase insolita; non hai identificato chi parlasse.
 - **I tuoi legami:**
-  - **Irene:** la tua fonte. Le hai promesso il suo nome in copertina, ma non è nel contratto.
-  - **Elena:** ha scoperto il tuo accordo. Non sai come userà la cosa.
-  - **Adele:** vorresti la sua versione della storia con Alberto.
-  - **Giulio:** ha dimenticato il telefono su un tavolo e tu hai fotografato una sua chat.
-  - **Marta:** ogni volta che le chiedi del 2006 cambia stanza.
-- **Missioni:** raccogli tre segreti. Non rivelare che la tua fonte è Irene.
+  - **Irene:** È la tua fonte e sta perdendo fiducia.
+  - **Elena:** Ha scoperto l'accordo.
+  - **Adele:** Ti interessa come testimone.
+  - **Giulio:** Lasciò il telefono incustodito: hai fotografato una chat e una foto che c'erano sopra.
+  - **Marta:** Evita ogni domanda sul 2006.
+- **Missioni:** Ottieni da Irene una verifica della versione che hai ricevuto. Confronta il tuo ricordo del camino con una prova documentale. Trova due dichiarazioni utilizzabili per la biografia senza inventarle, e decidi se riconoscere pubblicamente il contributo di Irene.
 
 ### Giulio Santini, 34 anni, la star del cinema
-- **Pubblico:** attore affascinante e vanitoso, famoso per i film tratti dai romanzi di Alberto.
-- **La tua storia:** Venivi dal nulla. Il film de *L'ultima pagina* ti ha reso una star e tutti pensano che tu debba tutto ad Alberto. Lui non perde occasione per ricordartelo. Con Adele è cominciata per gioco, ora è la cosa più seria che hai.
-- **Il tuo segreto:** tu e Adele state insieme di nascosto e Alberto minacciava di raccontarlo. Vuoi lasciare il suo prossimo film per quello di Dario. **Non hai ucciso Alberto.**
-- **La tua notte:** eri con Adele nella saletta musica fino alle 23:43, poi in salone. Hai scattato foto per tutta la sera. Alle 23:51 eri al camino con Marcello e Alessandro: qualcuno ha parlato, ma con la musica non hai capito chi né cosa.
+- **Pubblico:** Attore affascinante e vanitoso, divenuto famoso recitando nei film tratti dai romanzi di Alberto.
+- **La tua storia:** Per anni Alberto ti ha ricordato che gli devi il successo. I tuoi ultimi film hanno deluso e hai bisogno di un progetto nuovo; Dario ha qualcosa di autentico. Adele non sa quanto tu tema di perdere la carriera.
+- **Il tuo segreto:** Stai con Adele, hai problemi economici e vuoi sciogliere un contratto gestito da Marcello. Hai prestato 40.000 euro ad Alessandro e conservi una copia di una richiesta di credito di dubbia provenienza che ti mostrò fra le sue garanzie. **Non hai ucciso Alberto.**
+- **La tua notte:** Eri con Adele nella saletta fino alle 23:43, poi nel salone fino al brindisi. Hai scattato foto e ripreso i preparativi per tutta la sera, ma il materiale è ancora da riguardare. Alle 23:51 hai fatto un selfie con Marcello e Alessandro. Uno dei due ha detto qualcosa, ma non hai capito cosa.
 - **I tuoi legami:**
-  - **Adele:** la donna che ami. Vorresti dirlo a tutti, lei no.
-  - **Dario:** il suo film è la tua occasione di essere preso sul serio.
-  - **Alessandro:** ti deve 40.000 euro e ti evita.
-  - **Elia:** ti guarda come se gli avessi rubato qualcosa, e non sai perché.
-  - **Marcello:** ha i diritti dei tuoi film: può bloccarti.
-  - **Pietro:** ti guarda come se sapesse qualcosa.
-- **Missioni:** proteggi il segreto con Adele. Convinci due persone a sostenere il film di Dario.
+  - **Adele:** Vuole discrezione.
+  - **Dario:** Deve avviare il film.
+  - **Alessandro:** Ti deve denaro.
+  - **Marcello:** Può bloccarti professionalmente.
+  - **Elia:** Sembra rimproverarti il successo.
+  - **Pietro:** Conosce più chat di quanto dovrebbe.
+- **Missioni:** Chiarisci con Alessandro il debito e il documento. Ottieni da Marcello una discussione pubblica sul contratto. Decidi con Adele se rivelare la relazione per chiarirvi reciprocamente.
 
 ### Elena Moretti, 52 anni, la moglie
-- **Pubblico:** direttrice della Fondazione Moretti, elegante e strategica. Madre di Dario.
-- **La tua storia:** Hai trasformato un uomo disordinato in un monumento: la fondazione, i premi, la villa. Ventisei anni fa portasti via Alberto a Laura. Poi Adele lo portò via a te. Hai deciso di andartene, ma non a mani vuote.
-- **Il tuo segreto:** stavi per separarti e hai spostato dei soldi su un tuo conto. Sei la beneficiaria della polizza sulla vita. **Non hai ucciso Alberto.**
-- **La tua notte:** tra le 23:40 e le 23:50 eri in camera a nascondere le carte della separazione. 🆕 Hai sentito qualcuno frugare nella stanza accanto. Puoi dire che eri al telefono con l'avvocato, ma è falso.
+- **Pubblico:** Direttrice della Fondazione Moretti, elegante e strategica; madre di Dario.
+- **La tua storia:** Hai trasformato la fama di Alberto in una fondazione. Ventisei anni fa lo scegliesti sapendo che lasciava Laura; in seguito scopriste entrambi il prezzo di quel matrimonio. Hai deciso di separarti.
+- **Il tuo segreto:** Hai spostato parte dei fondi su un tuo conto e sei beneficiaria della polizza sulla vita. Consultando i conti della fondazione hai scoperto che una quota dei finanziamenti proviene dal romanzo contestato. Temevi che lo scandalo travolgesse anche Dario. **Non hai ucciso Alberto.**
+- **La tua notte:** Tra le 23:40 e le 23:50 eri in camera a riporre carte della separazione. Hai sentito qualcuno cercare qualcosa nella stanza accanto, ma non lo hai visto. Puoi dire che eri al telefono con l'avvocato, ma non è vero.
 - **I tuoi legami:**
-  - **Dario:** tuo figlio. Hai scoperto che Alberto voleva rubargli il lavoro e gliel'hai taciuto.
-  - **Laura:** non ti ha mai perdonata, e non ha torto.
-  - **Adele:** l'ex amante di tuo marito, che devi pure invitare a cena.
-  - **Pietro:** hai in mano il suo accordo segreto: puoi ricattarlo.
-  - **Vittorio:** la sua causa può bloccare la villa e la fondazione.
-  - **Alessandro:** ti tratta da intrusa da quando era bambino.
-  - **Irene:** ha visto le carte del tuo avvocato. Speri che taccia.
-- **Missioni:** proteggi Dario. Trova qualcuno che confermi che la separazione era già in corso.
+  - **Dario:** Merita il suo film.
+  - **Laura:** Conosce il passato.
+  - **Adele:** Ti ha ferita.
+  - **Pietro:** Ha un accordo segreto con un editore.
+  - **Vittorio:** Contesta la villa.
+  - **Irene:** Ha visto le carte dell'avvocato.
+  - **Alessandro:** Ti considera l'usurpatrice.
+- **Missioni:** Ottieni da Irene una conferma della separazione già avviata. Affronta Roberto sulla provenienza dei fondi. Scegli con Dario se proteggere la fondazione o ammettere che il denaro contestato va restituito.
 
 ### Laura Moretti, 60 anni, l'ex moglie
-- **Pubblico:** ex insegnante, disincantata e intelligente. Madre di Alessandro.
-- **La tua storia:** Hai insegnato per trent'anni. Tra i tuoi alunni c'era il piccolo Elia, e fuori da scuola diventasti la confidente di sua madre Claudia. Quando capisti che il libro di Alberto era il suo, tacesti: lui manteneva Alessandro. È la cosa di cui ti vergogni di più.
-- **Il tuo segreto:** hai una relazione con Roberto. Sapevi che il romanzo non era di Alberto e hai taciuto per Alessandro. Anni fa hai visto tra le sue carte una lettera di Claudia: non hai letto a chi era indirizzata. 🆕 Sai che Vittorio cedette la villa quando era disperato e senza un avvocato. **Non hai ucciso Alberto.**
-- **La tua notte:** alle 22:10 hai bevuto un whisky con Alberto nello studio. Dalle 23:41 alle 23:45 circa eri con Roberto in sala musica. 🆕 Dalla saletta accanto venivano le voci di una coppia. Puoi dire che eri sola.
+- **Pubblico:** Ex insegnante, disincantata e intelligente; madre di Alessandro.
+- **La tua storia:** Claudia era la madre di un tuo alunno e divenne una tua amica. Le promettesti aiuto quando denunciò il plagio, ma Alberto minacciò di interrompere il sostegno ad Alessandro. Per paura, ti tirasti indietro.
+- **Il tuo segreto:** Hai una relazione con Roberto, conoscevi il plagio e anni fa vedesti una busta di Claudia tra le carte di Alberto senza leggere il destinatario. Hai conservato alcuni documenti che Claudia ti aveva affidato. Sapesti anche delle difficoltà di Vittorio alla cessione. **Non hai ucciso Alberto.**
+- **La tua notte:** Alle 22:10 beveste un whisky nello studio. Dalle 23:41 alle 23:45 eri con Roberto in sala musica; dalla saletta vicina venivano voci di una coppia.
 - **I tuoi legami:**
-  - **Roberto:** lo ami da quando eri sposata con Alberto.
-  - **Alessandro:** tuo figlio. Sai che è nei guai, non quanto.
-  - **Elia:** il tuo ex alunno. Non sai come dirgli che hai sempre saputo.
-  - **Elena:** ti portò via il marito. Oggi quasi la ringrazi.
-  - **Vittorio:** sai che fu raggirato. Aspetta che tu lo dica.
-  - **Marta:** era l'amica di Claudia. Hai sempre pensato che nascondesse qualcosa.
-- **Missioni:** proteggi Alessandro. Non far scoprire a tutti la relazione con Roberto.
+  - **Roberto:** È l'amore che hai nascosto.
+  - **Alessandro:** È tuo figlio.
+  - **Elia:** Era un tuo alunno.
+  - **Elena:** È stata la nuova moglie di Alberto.
+  - **Vittorio:** Attende la tua testimonianza.
+  - **Marta:** Ti ha sempre dato l'impressione di nascondere qualcosa.
+- **Missioni:** Parla con Elia del motivo per cui tacesti. Ottieni da Alessandro una spiegazione delle sue difficoltà. Concorda con Roberto la rivelazione del vostro alibi se diventa necessaria.
 
 ### Irene Costa, 29 anni, l'assistente
-- **Pubblico:** organizzata e discreta. Gestisce agenda e documenti di Alberto.
-- **La tua storia:** Sei entrata qui sognando di scrivere. Dopo quattro anni conosci ogni segreto della casa e nessuno sa il tuo cognome. Hai battuto tu, su ordine di Alberto, il contratto che toglieva a Dario la sua sceneggiatura.
-- **Il tuo segreto:** passi documenti a Pietro e Alberto voleva licenziarti. Alle 23:25 gli hai dato una vecchia copia dell'autobiografia. 🆕 Hai visto una lettera dell'avvocato di Elena sulla separazione. **Non hai ucciso Alberto.**
-- **La tua notte:** alle 23:37 hai portato ad Alberto l'ultima versione stampata. 🆕 Non l'hai letta. Poi preparavi il brindisi tra cucina e salone. Alle 23:55 hai trovato il corpo.
+- **Pubblico:** Discreta, organizzata; gestisce agenda, documenti e archivi di Alberto.
+- **La tua storia:** Aspiravi a scrivere. Per quattro anni hai redatto pagine dell'autobiografia di Alberto senza comparire come autrice. Su suo ordine hai preparato la bozza di contratto che attribuisce a lui il film di Dario.
+- **Il tuo segreto:** Hai passato documenti a Pietro, che ti promise credito. Alberto aveva annunciato che ti avrebbe licenziata. Hai visto la lettera dell'avvocato di Elena e conosci l'organizzazione dell'archivio. **Non hai ucciso Alberto.**
+- **La tua notte:** Alle 23:25 consegnasti a Pietro una versione precedente. Alle 23:37 portasti ad Alberto l'unica stampa aggiornata dell'inserto finale, senza leggerla. Ti occupasti dei calici tra cucina e salone, poi alle 23:55 trovasti il corpo.
 - **I tuoi legami:**
-  - **Pietro:** ti ha promesso il tuo nome sul libro. Cominci a dubitarne.
-  - **Dario:** è tuo amico. Non hai il coraggio di dirgli del contratto.
-  - **Marcello:** ti ha offerto un lavoro. È l'unico che ti tratta da pari.
-  - **Elena:** ti chiede documenti e tu hai visto quelli della separazione.
-  - **Elia:** una volta ti ha chiesto le carte del 2005. Gli hai detto che non c'erano.
-- **Missioni:** proteggi l'accordo con Pietro. Scopri tre persone che sono entrate nello studio.
+  - **Pietro:** Ti deve un riconoscimento.
+  - **Dario:** È tuo amico e non sa che preparasti il contratto.
+  - **Marcello:** Ti ha offerto un lavoro.
+  - **Elena:** Ti ha chiesto riservatezza.
+  - **Elia:** Ti aveva chiesto le carte del 2005 e tu hai negato che ci fossero.
+- **Missioni:** Ottieni da Pietro un chiarimento sulla promessa che ti fece. Racconta a Dario il contratto e chi te lo ordinò. Ricostruisci per il gruppo le due versioni dell'autobiografia quando le prove diventano disponibili.
 
 ### Marta De Luca, 48 anni, la scrittrice rivale
-- **Pubblico:** autrice combattiva. Era amica di Claudia e ha aiutato Elia dopo la sua morte.
-- **La tua storia:** Nel 2005 avevi 27 anni e nessuno ti pubblicava. Claudia ti diede il suo manoscritto, tu lo mostrasti ad Alberto e in cambio uscì il tuo primo libro. Lei morì senza perdonarti. Hai cresciuto Elia anche per questo, ma ormai lo ami davvero.
-- **Il tuo segreto:** fosti tu a dare ad Alberto il manoscritto di Claudia, in cambio di un aiuto per pubblicare. Il 30 dicembre ti ha scritto che lo avrebbe raccontato. **Non hai ucciso Alberto.**
-- **La tua notte:** alle 22:00 avete discusso. Tra le 23:40 e le 23:50 eri sola in biblioteca, a cercare le pagine originali di Claudia.
+- **Pubblico:** Autrice combattiva, amica di Claudia; si occupò di Elia dopo la sua morte.
+- **La tua storia:** Nel 2005 avevi ventisette anni e nessuno ti pubblicava. Claudia ti affidò il manoscritto: tu lo passasti ad Alberto. In cambio lui fece pubblicare il tuo libro e ti procurò un anticipo. Claudia morì senza perdonarti; Elia oggi è la cosa più importante della tua vita.
+- **Il tuo segreto:** Sei responsabile di aver consegnato il manoscritto. Conservi ancora la lettera di Alberto che confermava l'accordo, ma non la vuoi mostrare. Hai passato a lungo la colpa a Marcello, senza prove della sua complicità. Il 30 dicembre Alberto ti ha avvisato che avrebbe raccontato la verità. **Non hai ucciso Alberto.**
+- **La tua notte:** Alle 22:00 litigaste. Dalle 23:37 alle 23:50 cercavi in archivio/biblioteca le carte di Claudia insieme ad Alessandro. Lo hai visto per tutto il tempo e siete arrivati insieme in salone alle 23:50; ammettere l'incontro ti obbligherebbe a spiegare cosa cercavi.
 - **I tuoi legami:**
-  - **Elia:** è come un figlio. Se sapesse, lo perderesti.
-  - **Marcello:** pubblicò il libro rubato: sei convinta che fosse complice.
-  - **Laura:** era amica di Claudia. Temi che sappia di te.
-  - **Pietro:** fa troppe domande sul 2006.
-  - **Roberto:** fu lui a registrare i 12.000 euro che Alberto ti fece avere dalla casa editrice nel 2006.
-  - **Vittorio:** sapete entrambi di aver ricevuto un messaggio di scuse da Alberto.
-- **Missioni:** fai emergere la colpa di Alberto nel plagio. Non far scoprire a Elia il tuo ruolo, oppure ottieni il suo perdono.
+  - **Elia:** È come un figlio.
+  - **Marcello:** Pubblicò il romanzo.
+  - **Laura:** Forse sa più di quanto dica.
+  - **Roberto:** Registrò il denaro.
+  - **Pietro:** Vuole la storia del 2006.
+  - **Vittorio:** Ha ricevuto un estratto.
+  - **Alessandro:** Ti serve per proteggere il tuo alibi.
+- **Missioni:** Scopri da Elia la provenienza del dattiloscritto. Affronta Roberto sul registro. Scegli se offrire a Elia una confessione spontanea o spiegargli il tuo ruolo dopo la comparsa delle prove.
 
 ### Adele Monti, 43 anni, la musa
-- **Pubblico:** attrice carismatica e teatrale. Ha ispirato molti romanzi di Alberto.
-- **La tua storia:** Nel 2005, giovane attrice, leggesti in pubblico una pagina di una scrittrice sconosciuta: era Claudia. Anni dopo ritrovasti quelle parole in un film di Alberto. Lui ti diede una parte e tu non facesti domande. Poi diventasti la sua amante, e i tuoi segreti finirono nei suoi libri.
-- **Il tuo segreto:** sei stata l'amante di Alberto e ora stai con Giulio. Hai preparato una diffida contro l'autobiografia. **Non hai ucciso Alberto.**
-- **La tua notte:** eri con Giulio nella saletta musica fino alle 23:43. 🆕 Dalla sala accanto venivano le voci di una coppia. Poi ti sei fermata nel corridoio e infine sei andata in salone.
+- **Pubblico:** Attrice carismatica e teatrale; ha ispirato numerosi romanzi di Alberto.
+- **La tua storia:** Nel 2005, giovane attrice, leggesti brani di Claudia durante un festival. Conservi ancora una registrazione dell'evento. Anni dopo ritrovasti parte del testo in un film tratto dal romanzo di Alberto. Alberto favorì la tua carriera e trasformò in materiale letterario molte confidenze personali.
+- **Il tuo segreto:** Sei stata l'amante di Alberto e ora stai con Giulio. Hai preparato una diffida per le pagine dell'autobiografia che ti riguardano. Hai la registrazione di quel festival e temi che dimostri quanto a lungo hai taciuto. **Non hai ucciso Alberto.**
+- **La tua notte:** Fino alle 23:43 eri con Giulio nella saletta; sentivi voci dalla sala musica. Poi sei rimasta qualche minuto da sola nel corridoio, prima di tornare in salone. È passato qualcuno, ma pensavi ad altro: con calma forse ricorderai meglio.
 - **I tuoi legami:**
-  - **Giulio:** lo ami, ma hai paura che ti rovini la carriera.
-  - **Elena:** sa di te e Alberto. Vi sorridete e vi detestate.
-  - **Elia:** hai conosciuto la voce di sua madre prima di lui, e non glielo hai mai detto.
-  - **Pietro:** ti gira intorno per avere la tua storia.
-  - **Dario:** ti piace, perché non somiglia a suo padre.
-- **Missioni:** proteggi Giulio. 🆕 Trova due persone a cui Alberto ha rubato un'idea o una storia.
+  - **Giulio:** Teme lo scandalo e tu non conosci tutte le sue difficoltà.
+  - **Elena:** Non ti perdona Alberto.
+  - **Elia:** Merita di sentire la voce di sua madre.
+  - **Pietro:** Vuole la tua storia.
+  - **Dario:** Potrebbe offrirti un film che non dipende da Alberto.
+- **Missioni:** Chiarisci con Giulio il futuro della vostra relazione. Mostra a Elia la prova del festival quando ne comprendi l'importanza. Ricostruisci cosa hai visto in corridoio, distinguendo osservazione da deduzione.
 
-## 7. Il finale (da leggere a voce)
+## 6. Il nucleo della soluzione (non mostrare)
 
-> «L'assassino è Marcello Rinaldi. Nel 2005 amava Claudia Ferrante. Alberto le rubò il romanzo e poi li mise l'uno contro l'altra, per salvarsi.
->
-> Stanotte, sull'ultima pagina dell'autobiografia, Marcello ha scoperto che Claudia gli aveva scritto. Quella pagina esisteva solo nello studio, dalle 23:37. Eppure alle 23:51, vicino al camino, qualcuno parlava già di una lettera mai arrivata. Al camino c'erano tre uomini. Giulio era in salone, e lo dicono le sue foto. Alessandro frugava in archivio, e Marta lo ha sentito. Marcello diceva di essere al telefono, ma nessuno ha chiamato.
->
-> Dietro i libri della sala lettura c'è il fascicolo scomparso. E nella giacca di Alberto c'è una busta, con il nome di Marcello. Gliel'avrebbe data a mezzanotte.»
+1. P21, P33 e P22 stabiliscono che la frase «una porta fatta di carta che non si è mai aperta» appartiene al nuovo inserto consegnato solo nello studio. La vecchia versione in mano a Pietro non la contiene.
+2. P17 colloca quella frase al camino, prima che Irene trovi il corpo. P24 permette di restringere la fonte della voce ai tre uomini presenti nella zona. Il ricordo di Pietro non attribuisce da solo la frase a Marcello.
+3. P24 documenta Giulio in salone prima del selfie; P40 e la testimonianza reciproca documentano Alessandro e Marta durante la ricerca. Questi elementi sono molto più solidi delle precedenti fotografie isolate. Prima del filmato Giulio era con Adele; dopo il selfie il filmato mostra tutti e tre fino alla scoperta. P33 rende irrilevanti le visite precedenti come modo di conoscere l'inserto.
+4. P32 descrive un uomo in giacca scura e papillon nero che lascia delle carte in sala lettura. Dei tre al camino sono vestiti così Marcello e Alessandro (Giulio è in velluto bordeaux, si vede nel selfie). P40 esclude Alessandro: resta Marcello. Il fascicolo lì ritrovato presenta uno strappo combaciante con P22; R1/P18 suggeriscono i tre gemelli identici, non identificano Marcello autonomamente. P23 smentisce il racconto originale della telefonata, non prova da solo il delitto.
+5. P01/P02/P06/P20, la storia di Claudia e la lettera nella giacca chiariscono il movente. Nessuna prova legata alla lettera va consegnata singolarmente troppo presto.
+6. La catena è cumulativa: conoscenza di un testo inedito, identità del gruppo, alibi verificabili, incontro con il fascicolo e movente. Non sostenere che l'alibi parziale di un altro sospettato gli renda impossibile aver agito. Il risultato è il quadro investigativo più forte, non una certezza forense.
 
-**La lettera di Claudia** (testo del kit, invariato):
+## 7. Finale da leggere dopo le accuse
 
-> Marcello, oggi ho finalmente capito che non sei stato tu a tradirmi. Avrei dovuto ascoltarti quando mi dicevi che non sapevi nulla. Ho permesso alla rabbia di decidere al posto mio e ho trascorso troppo tempo a odiarti per qualcosa che non avevi fatto. Non so se esista ancora un posto per noi. Non so nemmeno se tu voglia rivedermi. Ma se vorrai incontrarmi, io ci sarò. Certe storie meritano una seconda possibilità. Claudia
+«Alberto Moretti ha costruito la propria fama con una storia che non aveva scritto. Ma non è il furto di un libro, da solo, ad averlo ucciso.
+
+Nel 2005 Claudia Ferrante amava Marcello Rinaldi. Quando il romanzo uscì, Alberto fece loro credere di essere stati traditi l'uno dall'altra. E quando Claudia scoprì l'inganno, gli affidò l'unica cosa che avrebbe potuto rimettere insieme la loro vita.
+
+Quella notte, una pagina nuova è stata consegnata ad Alberto, nello studio. Non era nella copia del biografo. Eppure qualcuno ne conosceva le parole prima ancora che fosse trovato il corpo. Una voce al camino; tre uomini. Il filmato ci racconta dov'era Giulio. Due testimonianze concordanti ci raccontano dov'erano Alessandro e Marta. Adele ha visto un uomo in giacca scura e papillon nero lasciare delle carte nella sala dove è ricomparso il fascicolo. Al camino erano in due, vestiti così. Uno era stato in archivio, con Marta. L'altro raccontava di una telefonata che nessuno ha mai fatto.
+
+Marcello è l'assassino. Non perché fosse l'unico ad avere un motivo. Quasi tutti ne avevano uno. È l'uomo che ha trasformato la scoperta di una vita perduta in un'altra irreparabile ingiustizia.
+
+Nella giacca di Alberto è rimasta una busta. Sarebbe stata consegnata a mezzanotte. Questa è la lettera di Claudia.»
+
+### La lettera di Claudia, da leggere per ultima
+
+Marcello,
+
+oggi ho capito che ci hanno lasciati credere alla stessa menzogna. Ho passato mesi a pensare che mi avessi venduta, e mesi a dire a me stessa che non volevo più vederti. La rabbia era l'unica cosa che mi permetteva di non ammettere quanto mi mancassi.
+
+Non posso restituirti il tempo che abbiamo perduto. Non so nemmeno se tu voglia ancora ascoltarmi. Ma ti devo la verità, anche se dovesse cambiare tutto.
+
+Se vorrai incontrarmi, sarò lì. Non ti prometto che sarà facile. Ti prometto soltanto che stavolta le parole saranno le nostre.
+
+Claudia
+
+### Epilogo facoltativo
+
+Chiedi a Elia se pubblicherà la verità e come ricorderà Marta; a Dario se firmerà finalmente il suo film; a Elena se la fondazione vorrà riparare il danno; a Laura e Roberto se smetteranno di nascondersi; ad Alessandro e Vittorio cosa faranno della villa; a Irene e Pietro a chi spetta raccontare questa storia. Non imporre una risposta: gli interpreti scelgono il destino dei propri personaggi.
