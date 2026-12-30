@@ -29,7 +29,7 @@ ok('narratrice: 13 schede', (await n.from('character_secrets').select()).data.le
 ok('narratrice: 52 indizi', (await n.from('clues').select()).data.length === 52)
 const schede = (await laura.from('character_secrets').select()).data
 ok('Laura vede solo la sua scheda', schede.length === 1 && schede[0].character_id === 'laura')
-ok('Laura vede solo il suo indizio iniziale', (await laura.from('clues').select()).data.map((c) => c.id).join() === 'P03')
+ok('Laura vede solo il suo indizio iniziale', (await laura.from('clues').select()).data.map((c) => c.id).join() === 'P02')
 ok('Laura vede solo le sue consegne', (await laura.from('deliveries').select()).data.length === 1)
 ok('Laura non vede la guida', !(await laura.from('clue_guide').select()).data?.length)
 ok('Laura non vede la soluzione', !(await laura.from('narrator_docs').select()).data?.length)

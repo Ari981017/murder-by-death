@@ -30,6 +30,8 @@ Nessun indizio basta da solo: bisogna incrociarne diversi, in mano a persone div
 
 ## 4. I testi
 
+**A chi vanno:** un indizio che accusa qualcuno non va a chi lo nasconderebbe, ma a chi ha interesse a usarlo. Fanno eccezione quelli che il proprietario vuole mostrare: per difendersi (P27, P34, P36) o per avere ragione (P04, P08, P15, P26).
+
 🔑 = serve per la soluzione. ✏️ = cambiato rispetto al kit (testo, destinatario o momento). 🆕 = nuovo.
 Ho tolto da tutte le carte i commenti che suggerivano come interpretarle.
 
@@ -38,8 +40,8 @@ Ho tolto da tutte le carte i commenti che suggerivano come interpretarle.
 | | A chi | Testo |
 |---|---|---|
 | **P01** 🔑✏️ | Roberto | *Foto.* Festival letterario, luglio 2005. Claudia, con un ciondolo ovale; dietro di lei Alberto, Marta e Marcello, con gli occhiali. |
-| **P02** 🔑✏️ | Marta | *Lettera.* «A M., perché alcune storie meritano di essere vissute prima ancora di essere scritte. Claudia, luglio 2005.» |
-| **P03** | Laura | *Chat, 31/12, 16:18.* Alessandro: «Mamma, devi parlargli. Se firma quel documento, per me è finita. Non può farmi questo dopo tutto quello che mi ha promesso.» |
+| **P02** 🔑✏️ | Laura | *Lettera.* «A M., perché alcune storie meritano di essere vissute prima ancora di essere scritte. Claudia, luglio 2005.» |
+| **P03** | Adele | *Chat, 31/12, 16:18.* Alessandro: «Mamma, devi parlargli. Se firma quel documento, per me è finita. Non può farmi questo dopo tutto quello che mi ha promesso.» |
 | **P04** | Dario | *Documento.* Sceneggiatura "La città senza ombre", settembre 2026, autore Dario Moretti. Bozza di contratto del 28 dicembre: autore Alberto Moretti. Non firmata. |
 | **P38** ✏️ | Giulio | *Mail, 27/12.* Dario: «Se mio padre presenta il progetto a suo nome, mostrerò le bozze originali e farò saltare il contratto. Non può farlo anche a me.» |
 | **P07** ✏️ | Irene | *Chat, 31/12.* 18:41 Alberto: «Elia, dobbiamo parlare con calma.» 18:43 Elia: «Hai avuto vent'anni. Stasera pagherai per quello che hai fatto a mia madre.» 18:45 Alberto: «Non conosci tutta la storia.» |
@@ -49,7 +51,7 @@ Ho tolto da tutte le carte i commenti che suggerivano come interpretarle.
 | **P14** ✏️ | Elena | *Documento, 25/12.* Accordo tra Pietro Gentile ed Editrice Aurora Nuova: compenso per materiale esclusivo su Alberto Moretti, alla consegna del dossier. |
 | **P15** ✏️ | Elia | *Dattiloscritto, novembre 2005.* "L'ultima pagina", di Claudia Ferrante. «Ogni casa contiene una stanza che nessuno visita più, e ogni memoria una porta che nessuno ha il coraggio di aprire.» Lo stesso passaggio è nel romanzo pubblicato da Alberto nel 2006. Allegata la ricevuta dell'antiquario: «venditore: Moretti». |
 | **P26** ✏️ | Vittorio | *Documento.* Atto con cui Alberto acquisì la quota di Villa Aurora di Vittorio. Testimone: Roberto Valenti. Allegata la richiesta di revisione: la causa è ancora aperta. |
-| **P39** 🆕 | Adele | *Giornale.* «Adele Monti, la musa che non perdona». L'attrice sull'ultimo romanzo di Moretti: «Ha messo in piazza cose che gli avevo confidato. Prima o poi qualcuno gli presenterà il conto.» |
+| **P39** 🆕 | Marta | *Giornale.* «Adele Monti, la musa che non perdona». L'attrice sull'ultimo romanzo di Moretti: «Ha messo in piazza cose che gli avevo confidato. Prima o poi qualcuno gli presenterà il conto.» |
 
 ### Atto 2: i sospetti si allargano
 
@@ -57,11 +59,11 @@ Ho tolto da tutte le carte i commenti che suggerivano come interpretarle.
 |---|---|---|
 | **P05** ✏️ | Giulio | *Chat, 31/12.* 22:48 Giulio: «Riusciamo a parlare del contratto prima del brindisi?» 22:51 Marcello: «Domani, con calma. Stasera non è aria.» 22:52 Giulio: «Problemi con Alberto?» 22:54 Marcello: «Li ha mezza villa, a quanto vedo.» |
 | **P10** ✏️ | Giulio | *Foto.* Elia davanti alla porta dello studio. La stampa è ritagliata e non mostra l'ora. |
-| **P12** ✏️ | Vittorio | *Documento.* Polizza sulla vita di Alberto Moretti. Beneficiaria: Elena Moretti. |
+| **P12** ✏️ | Alessandro | *Documento.* Polizza sulla vita di Alberto Moretti. Beneficiaria: Elena Moretti. |
 | **P16** ✏️ | Roberto | *Documento.* Rinaldi Editore, registro dei pagamenti, 18/04/2006: 12.000 euro a Marta De Luca, «anticipo sul primo romanzo». Richiesto da Alberto Moretti, registrato da Roberto Valenti. |
-| **P18** | Alessandro | *Taccuino.* A una premiazione Alberto, Marcello e Giulio ricevettero gemelli argentati identici. Stasera quelli di Alberto li indossavi tu. |
+| **P18** | Roberto | *Taccuino.* A una premiazione Alberto, Marcello e Giulio ricevettero gemelli argentati identici. Stasera quelli di Alberto li indossava Alessandro. |
 | **P23** 🔑✏️ | Irene | *Documento.* Registro del telefono fisso della villa, 31/12: nessuna chiamata tra le 23:30 e le 23:55. |
-| **P29** ✏️ | Pietro | *Vocale di Alberto, 30/12.* «So che hai copiato i documenti. Se domani quelle pagine finiscono in altre mani, partirà una denuncia.» |
+| **P29** ✏️ | Marcello | *Vocale di Alberto, 30/12.* «So che hai copiato i documenti. Se domani quelle pagine finiscono in altre mani, partirà una denuncia.» |
 | **P36** ✏️ | Vittorio | *Taccuino.* Alle 23:20 litigasti con Alberto nello studio. Venivi dal giardino e avevi le scarpe bagnate. La fotografia era ancora intera, sulla scrivania; accanto c'era un bicchiere. |
 
 ### Atto 3: il passato
@@ -71,12 +73,12 @@ Qui vanno anche le 13 lettere di Alberto (vedi sezione 6).
 | | A chi | Testo |
 |---|---|---|
 | **P06** 🔑✏️ | Laura | *Taccuino.* Nel 2006 Claudia ti disse: «Continuo ad aspettare una risposta che non arriva». Alberto le aveva assicurato che quella persona non voleva più saperne di lei. Non ti disse mai chi fosse. |
-| **P19** | Marta | *Lettera, febbraio 2006.* «Non riesco a capire come tu abbia potuto consegnargli quelle pagine. Ti avevo chiesto soltanto di leggerle, non di decidere del loro destino. Claudia» |
+| **P19** | Laura | *Lettera, febbraio 2006.* «Non riesco a capire come tu abbia potuto consegnargli quelle pagine. Ti avevo chiesto soltanto di leggerle, non di decidere del loro destino. Claudia» |
 | **P20** 🔑✏️ | Vittorio | *Taccuino.* Estate 2005: lontano dal festival vedesti Claudia passeggiare mano nella mano con un uomo. Era distante: capelli scuri, occhiali. Non era Alberto. |
 | **P21** 🔑✏️ | Dario | *Taccuino.* Alle 23:34 Alberto stava aggiungendo un passaggio all'ultima pagina dell'autobiografia. Ti disse: «Questo non l'ha ancora letto nessuno». Non te lo mostrò. |
 | **P22** 🔑 | Laura | *Dattiloscritto trovato nello studio.* «Per anni ho lasciato che due persone credessero di essere state tradite l'una dall'altra. Non è stato il libro a separarli, ma una lettera mai consegnata.» |
-| **P31** ✏️ | Laura | *Lettera di Alberto a Laura.* «Ti chiedo di non parlare dell'origine del libro. Alessandro ha bisogno di stabilità, e il nostro accordo dipende da questo.» |
-| **P35** ✏️ | Marcello | *Documento, 2006.* Contratto de "L'ultima pagina". Alberto Moretti dichiara alla casa editrice di esserne l'unico autore. |
+| **P31** ✏️ | Elia | *Lettera di Alberto a Laura.* «Ti chiedo di non parlare dell'origine del libro. Alessandro ha bisogno di stabilità, e il nostro accordo dipende da questo.» |
+| **P35** ✏️ | Roberto | *Documento, 2006.* Contratto de "L'ultima pagina". Alberto Moretti dichiara alla casa editrice di esserne l'unico autore. |
 | **P37** ✏️ | Elena | *Messaggio di Alberto, 30/12, 16:12, inviato a Marcello, Dario, Vittorio e Marta.* «A ognuno di voi devo una verità. Vi mando le pagine che vi riguardano. Non ho il diritto di chiedervi di perdonarmi.» Gli allegati non si aprono. |
 
 ### Atto 4: la stretta finale
@@ -85,7 +87,7 @@ Qui vanno anche le 13 lettere di Alberto (vedi sezione 6).
 |---|---|---|
 | **P17** 🔑✏️ | Pietro | *Taccuino, 23:51, salone.* Una voce d'uomo alle tue spalle, vicino al camino: «Non è un libro che separa due persone. È una lettera che non arriva.» C'era musica e non ti sei voltato. Il corpo non era ancora stato trovato. |
 | **P24** 🔑✏️ | Giulio | *Tre foto dal tuo telefono, tutte in salone.* 23:44, il tavolo del brindisi. 23:47, Irene con i calici. 23:51, un selfie vicino al camino con Marcello e Alessandro. |
-| **P25** | Elia | *Documento, 29/12.* «Il 2 gennaio renderò pubblici i documenti che dimostrano il contributo di Claudia Ferrante a L'ultima pagina.» |
+| **P25** | Pietro | *Documento, 29/12.* «Il 2 gennaio renderò pubblici i documenti che dimostrano il contributo di Claudia Ferrante a L'ultima pagina.» |
 | **P27** ✏️ | Elena | *Documento, 22/12.* Bozza di accordo di separazione tra Elena e Alberto. Incontro fissato per gennaio. |
 | **P28** ✏️ | Giulio | *Foto.* L'originale dello scatto di Elia davanti allo studio: 31/12/2026, ore 23:14. |
 | **P30** ✏️ | Dario | *Taccuino.* Dalle 23:42 alle 23:45 circa eri con Elia nel salone piccolo. Poi vi siete separati. |
@@ -105,7 +107,7 @@ Solo per la narratrice: i giocatori vedono il testo, mai questa tabella.
 | | Cosa fa pensare | Cosa significa davvero | Chi mette in gioco |
 |---|---|---|---|
 | **P01** | Un ricordo innocuo | Claudia, Marta, Alberto e Marcello si conoscevano già. Marcello è l'uomo con gli occhiali | Marta, Marcello |
-| **P02** | «M.» sembra Marta, che infatti ce l'ha in mano | È per Marcello: era la loro storia d'amore | Marta, Marcello |
+| **P02** | «M.» sembra Marta, l'amica di Claudia | È per Marcello: era la loro storia d'amore | Marta, Marcello |
 | **P03** | Alessandro è disperato per i soldi | Vero, ma chiedeva aiuto alla madre | Alessandro |
 | **P04** | Dario aveva un motivo per odiare il padre | Alberto rubava ancora, come aveva fatto con Claudia | Dario, Irene |
 | **P38** | Dario minaccia il padre | Voleva smascherarlo. «Anche a me» dice che sapeva di Claudia | Dario, Elia |

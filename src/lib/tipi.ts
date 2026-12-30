@@ -12,7 +12,7 @@ export type Contenuto =
   | { style: 'taccuino'; content: { di: string; testo: string } }
   | { style: 'dattiloscritto'; content: { titolo?: string; autore?: string; testo: string; nota?: string } }
   | { style: 'giornale'; content: { testata: string; titolo: string; foto: string; testo: string } }
-export type Indizio = { id: string; position: number; act: number; title: string } & Contenuto
+export type Indizio = { id: string; position: number; act: number; title: string } & Contenuto & { content: { origine?: string } }
 export type Guida = {
   clue_id: string; suggested_character: string; is_key: boolean; is_decoy: boolean; is_initial: boolean
   seems: string | null; means: string | null; involves: string | null; warning: string | null

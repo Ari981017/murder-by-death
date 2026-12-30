@@ -14,8 +14,15 @@ const Foto = ({ src, didascalia, ora, i }: { src: string; didascalia: string; or
   </figure>
 )
 
+export const VistaIndizio = ({ indizio }: { indizio: Indizio }) => (
+  <>
+    <Oggetto indizio={indizio} />
+    {indizio.content.origine && <p className="mt-4 text-nebbia">{indizio.content.origine}</p>}
+  </>
+)
+
 /** Ogni indizio ha l'aspetto dell'oggetto che è. */
-export function VistaIndizio({ indizio: x }: { indizio: Indizio }) {
+function Oggetto({ indizio: x }: { indizio: Indizio }) {
   switch (x.style) {
     case 'foto':
       return <div className="grid gap-5 px-1">{x.content.foto.map((f, i) => <Foto key={f.src + f.ora} {...f} i={i} />)}<p className="text-lg">{x.content.testo}</p></div>

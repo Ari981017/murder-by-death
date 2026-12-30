@@ -24,7 +24,7 @@ export const indizi = [
   { id: 'P10', atto: 2, titolo: 'Fotografia davanti allo studio', stile: 'foto', contenuto: { foto: [{ src: '/img/indizi/elia.jpg', didascalia: 'Corridoio principale' }], testo: "Elia davanti alla porta dello studio. La stampa è ritagliata e non mostra l'ora." } },
   { id: 'P12', atto: 2, titolo: 'Polizza vita', stile: 'documento', contenuto: { intestazione: 'Polizza sulla vita', campi: [['Assicurato', 'Alberto Moretti'], ['Beneficiaria', 'Elena Moretti']], timbro: 'In vigore' } },
   { id: 'P16', atto: 2, titolo: 'Pagamento a Marta', stile: 'documento', contenuto: { intestazione: 'Rinaldi Editore', sotto: 'Registro dei pagamenti, 18 aprile 2006', campi: [['Paga', 'Rinaldi Editore'], ['Riceve', 'Marta De Luca'], ['Importo', '12.000 euro'], ['Causale', 'Anticipo sul primo romanzo'], ['Richiesto da', 'Alberto Moretti'], ['Registrato da', 'Roberto Valenti']] } },
-  { id: 'P18', atto: 2, titolo: 'Regali della casa editrice', stile: 'taccuino', contenuto: taccuino('Alessandro', 'A una premiazione mio padre, Marcello e Giulio ricevettero gemelli argentati identici. Stasera quelli di mio padre li indossavo io.') },
+  { id: 'P18', atto: 2, titolo: 'Regali della casa editrice', stile: 'taccuino', contenuto: taccuino('Roberto', 'A una premiazione Alberto, Marcello e Giulio ricevettero gemelli argentati identici. Stasera quelli di Alberto li indossava Alessandro.') },
   { id: 'P23', atto: 2, titolo: 'Registro telefonico', stile: 'documento', contenuto: { intestazione: 'Villa Aurora, telefono fisso', sotto: 'Registro delle chiamate, 31 dicembre 2026', testo: 'Dalle 23:30 alle 23:55: nessuna chiamata.' } },
   { id: 'P29', atto: 2, titolo: 'Minaccia di denuncia', stile: 'chat', contenuto: chat('Alberto e Pietro', [['Alberto', '19:26', 'So che hai copiato i documenti. Se domani quelle pagine finiscono in altre mani, partirà una denuncia.', '0:09']], '30 dicembre') },
   { id: 'P36', atto: 2, titolo: 'Ricordo della visita', stile: 'taccuino', contenuto: taccuino('Vittorio', "Alle 23:20 ho litigato con Alberto nello studio. Venivo dal giardino e avevo le scarpe bagnate. La fotografia era ancora intera, sulla scrivania. Accanto c'era un bicchiere.") },
@@ -51,6 +51,19 @@ export const indizi = [
   { id: 'P34', atto: 4, titolo: 'Conversazione completa', stile: 'chat', contenuto: chat('Adele e Giulio', [['Giulio', '23:11', 'Non possiamo continuare così. Prima o poi parlerà.'], ['Adele', '23:12', 'Gli ho dato tempo fino a stasera. Domani non sarà più un problema nostro.'], ['Giulio', '23:14', "Hai già parlato con l'avvocato?"], ['Adele', '23:15', 'Sì, se non ritira quelle pagine partirà la diffida.']], '30 dicembre') },
   { id: 'P40', atto: 4, titolo: "Rumori dall'archivio", stile: 'taccuino', contenuto: taccuino('Marta', "Ero in biblioteca. Dalle 23:40, per una decina di minuti, dall'archivio accanto venivano rumori di cassetti e scatole spostate, quasi senza pausa. Non so chi fosse.") },
 ]
+
+// Come è arrivato in mano a chi lo riceve.
+const origini = {
+  P02: 'Trovata in un libro che Claudia aveva prestato a Laura.',
+  P03: 'Visto sul telefono di Laura, lasciato su un divano.',
+  P12: 'Trovata tra le carte di Alberto, in archivio.',
+  P19: 'Copia trovata tra le lettere di Claudia.',
+  P25: 'Inviato in anteprima a un giornalista.',
+  P29: 'Alberto lo inoltrò al suo editore.',
+  P31: "Era in mezzo alle carte comprate dall'antiquario.",
+  P35: "Dall'archivio contabile della casa editrice.",
+}
+for (const x of indizi) if (origini[x.id]) x.contenuto.origine = origini[x.id]
 
 const L = {
   alessandro: "Ti ho lasciato credere che tutto ciò che possiedo un giorno sarebbe stato tuo. È stato il mio errore più grande. Ho trovato tracce delle vendite dei miei originali; non volevo umiliarti davanti a tutti, ma non posso fingere che non sia accaduto. Non voglio che tu passi il resto della vita ad aspettare la morte di qualcun altro.",
