@@ -1,20 +1,107 @@
-# La lettera di mezzanotte
+# Murder Mystery Dinner
 
-App per una cena con delitto, 13 personaggi e una narratrice. **Questo repository contiene la soluzione: chi gioca non deve leggerlo.**
+**A phone app for running a murder mystery dinner party: one narrator, 13 suspects, one body in the study.**
 
-- `STORIA.md`, `INDIZI.md`: storia, schede e indizi. `content/indizi.mjs`: i testi mostrati nell'app.
-- `src/`: app (React). `netlify/functions/avvisa.mts`: notifiche. `supabase/migrations/`: tabelle e permessi.
+> [!CAUTION]
+> **Spoilers ahead.** This repository contains the full story, every secret and the solution. If you are going to play, stop here and just use the link your host sent you. This page is spoiler-free; the other files are not.
 
-## Mettere l'app online
+![The login screen, the crime scene map and the guest list](docs/screenshots.jpg)
 
-1. **Supabase**: crea un progetto, apri *SQL Editor*, incolla tutto `accessi-database.sql` e premi *Run*.
-2. In *Project Settings > API Keys* copia la chiave *publishable*; in *Data API* copia l'indirizzo del progetto.
-3. **Netlify**: *Add new project > Import from GitHub* e scegli questo repository e il ramo con l'app.
-4. In *Environment variables* inserisci le quattro variabili elencate in `accessi.txt`, poi fai partire il deploy.
-5. Apri il sito, entra come `narratrice` e poi, da un altro telefono, come un personaggio.
+## The story
 
-`accessi-database.sql` e `accessi.txt` sono privati: si creano con `npm run seed && npm run accessi` e git li ignora.
+New Year's Eve, 2026. The famous novelist Alberto Moretti has gathered family, friends and rivals at Villa Aurora. Snow has closed the road and the phones have no signal. At 23:55, five minutes before the toast, he is found dead in his study.
 
-## In locale
+Everyone at the table had a reason to be angry with him, and everyone is hiding something. The game is called *La lettera di mezzanotte* ("The Midnight Letter"). The app and all the game texts are in Italian.
 
-`npm install`, `npx supabase start`, copia `.env.example` in `.env.local`, poi `npm run dev`. Prova dei permessi: `node tests/permessi.mjs` (azzera la partita, solo in locale; usa password di prova `nome-prova`).
+## How it works
+
+Each guest logs in on their own phone with their character's name and a password. The narrator runs the evening from a separate panel and decides who learns what, and when.
+
+**Players get**
+
+- their character sheet: background, secret, movements on the night, relationships and missions
+- a private inbox of clues, designed to look like the real thing: letters, chats, photos, documents, newspaper cuttings
+- a notification when a new clue arrives
+- maps of the villa and the crime scene, a guest list and private notes
+
+**The narrator gets**
+
+- 39 clues sorted into four acts, each with what it suggests and what it really means
+- one-tap sending to one guest, several or everyone, with read receipts
+- every character sheet, the full timeline and the solution
+- a test notification for all phones, and a reset button to start over
+
+There is no voting and no ending in the app: accusations happen out loud, around the table.
+
+## Tech stack
+
+| Part | Built with |
+|---|---|
+| App | React, TypeScript, Vite, Tailwind CSS, installable as a PWA |
+| Data, login, live updates | Supabase (Postgres, Auth, Realtime) |
+| Push notifications | Web Push, sent by a Netlify Function |
+| Hosting | Netlify |
+
+Secrets and clues are not in the app's code. They live in the database, where row-level security lets each player read only their own sheet and the clues they have been sent.
+
+## Set up your own game
+
+You need Node.js 22, a [Supabase](https://supabase.com) project and a [Netlify](https://www.netlify.com) account.
+
+1. **Create the private files.**
+
+   ```bash
+   npm install
+   npm run seed
+   npm run accessi
+   ```
+
+   This writes `accessi-database.sql` (the whole database) and `accessi.txt` (passwords and notification keys). Git ignores both. Never publish them.
+
+2. **Fill the database.** In a new Supabase project, open the SQL Editor, paste all of `accessi-database.sql` and run it.
+
+3. **Deploy.** Import this repository in Netlify and add these environment variables before the first deploy:
+
+   | Variable | Where to find it |
+   |---|---|
+   | `VITE_SUPABASE_URL` | Supabase project settings |
+   | `VITE_SUPABASE_PUBLISHABLE_KEY` | Supabase project settings, API keys |
+   | `VITE_VAPID_PUBLIC_KEY` | `accessi.txt` |
+   | `VAPID_PRIVATE_KEY` | `accessi.txt` (keep it secret) |
+
+4. **Test it.** Log in as `narratrice` (the narrator) on one phone and as a character on another, then send a clue.
+
+On iPhone, notifications only work after adding the site to the Home Screen from Safari and opening it from there.
+
+## Run it locally
+
+You need Docker for the local Supabase.
+
+```bash
+npx supabase start
+cp .env.example .env.local   # fill in the local URL and publishable key
+npm run dev
+```
+
+Create a login for each character from the local SQL editor:
+
+```sql
+select public.crea_accesso('narratrice', 'narratrice-prova');
+select public.crea_accesso('irene', 'irene-prova');
+```
+
+Push notifications need the deployed site. `tests/permessi.mjs` checks who can read what; it runs only against a local database and resets the game.
+
+## Project structure
+
+| Path | Contents |
+|---|---|
+| `src/` | The app |
+| `netlify/functions/` | The push notification function |
+| `supabase/migrations/` | Tables, permissions and database functions |
+| `supabase/seed.sql` | Game data, generated by `npm run seed` |
+| `content/indizi.mjs` | Clue texts (**spoilers**) |
+| `STORIA.md`, `INDIZI.md` | Story, characters, clues and solution, in Italian (**spoilers**) |
+| `PROGETTO.md` | Design notes, in Italian (**spoilers**) |
+
+To change the story, edit `STORIA.md`, `INDIZI.md` or `content/indizi.mjs`, then run `npm run seed` again.
