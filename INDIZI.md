@@ -1,157 +1,143 @@
-# La lettera di mezzanotte: revisione degli indizi
+# La lettera di mezzanotte: indizi e regia, versione 2
 
-> ⚠️ **Contiene la soluzione. Solo per la narratrice.**
-> Bozza da approvare del 29 dicembre 2026.
+> ⚠️ **Contiene la soluzione. Solo per la narratrice.** Da usare con [`STORIA.md`](STORIA.md).
+> 39 indizi (P11 è il gemello, reperto R1), 13 lettere, 7 reperti pubblici. 🔑 = serve per la soluzione.
 
-## 1. Perché era troppo facile
+## 1. A chi vanno
 
-- **P17 + P22:** Marcello diceva a Pietro, parola per parola, la frase della pagina trovata nello studio. Bastava confrontare due carte.
-- **P05, P20, P23, P32, P35, P37:** facevano tutte il suo nome, quasi sempre da solo.
-- **Le note** come "non prova che Marcello…" attiravano l'attenzione proprio su di lui.
-- **Due schede** (Marta e Roberto) lo collegavano a Claudia fin dall'inizio.
+Un indizio che accusa qualcuno non va a chi lo nasconderebbe, ma a chi ha interesse a usarlo. Fa eccezione P40: Marta e Alessandro devono decidere se raccontare cosa cercavano per avere un alibi.
 
-## 2. Come si risolve adesso
+## 2. Come si risolve
 
-Nessun indizio basta da solo: bisogna incrociarne diversi, in mano a persone diverse.
+1. P21, P33 e P22 stabiliscono che la frase «una porta fatta di carta che non si è mai aperta» appartiene al nuovo inserto consegnato solo nello studio. La vecchia versione in mano a Pietro non la contiene.
+2. P17 colloca quella frase al camino, prima che Irene trovi il corpo. P24 permette di restringere la fonte della voce ai tre uomini presenti nella zona. Il ricordo di Pietro non attribuisce da solo la frase a Marcello.
+3. P24 documenta Giulio in salone prima del selfie; P40 e la testimonianza reciproca documentano Alessandro e Marta durante la ricerca. Questi elementi sono molto più solidi delle precedenti fotografie isolate. Prima del filmato Giulio era con Adele; dopo il selfie il filmato mostra tutti e tre fino alla scoperta. P33 rende irrilevanti le visite precedenti come modo di conoscere l'inserto.
+4. P32 descrive un uomo in giacca scura e papillon nero che lascia delle carte in sala lettura. Dei tre al camino sono vestiti così Marcello e Alessandro (Giulio è in velluto bordeaux, si vede nel selfie). P40 esclude Alessandro: resta Marcello. Il fascicolo lì ritrovato presenta uno strappo combaciante con P22; R1/P18 suggeriscono i tre gemelli identici, non identificano Marcello autonomamente. P23 smentisce il racconto originale della telefonata, non prova da solo il delitto.
+5. P01/P02/P06/P20, la storia di Claudia e la lettera nella giacca chiariscono il movente. Nessuna prova legata alla lettera va consegnata singolarmente troppo presto.
+6. La catena è cumulativa: conoscenza di un testo inedito, identità del gruppo, alibi verificabili, incontro con il fascicolo e movente. Non sostenere che l'alibi parziale di un altro sospettato gli renda impossibile aver agito. Il risultato è il quadro investigativo più forte, non una certezza forense.
 
-1. **Chi ha letto la pagina?** Pietro ha sentito alle sue spalle, vicino al camino, una voce maschile parlare di "due persone" separate da una lettera (P17). Di quelle due persone Alberto parlava solo nella pagina stampata alle 23:37 (P21, P22, P33): chi ha parlato l'aveva letta, quindi era stato nello studio.
-2. **Chi c'era al camino?** Il selfie delle 23:51 mostra tre uomini: Marcello, Alessandro e Giulio (P24). Sono anche i tre con i gemelli uguali (P18).
-3. **Chi dei tre?** Le foto di Giulio lo collocano in salone (P24). I rumori dall'archivio coprono Alessandro (P40), che Adele ha visto lì vicino (P32). Resta Marcello, che diceva di telefonare: ma i cellulari non avevano rete e il fisso non è stato usato (P23).
-4. **Perché?** La dedica "A M." (P02), l'uomo con gli occhiali (P20, P01) e la risposta mai arrivata (P06) portano a lui e Claudia.
+## 3. Regia della serata
 
-**Il falso colpevole più forte è Alessandro:** debiti, testamento, gemelli, bugia sull'alibi e corridoio. Seguono Elia, Vittorio, Marta, Elena e Pietro.
+- Atto I (20–25 minuti): presentazioni in personaggio, lettura premessa e reperti, prime domande. Fai circolare gli indizi iniziali. Non parlare ancora della lettera originale.
+- Atto II (25–35 minuti): invia 8 carte a piccoli gruppi, invita i personaggi meno attivi a confrontarsi con i diretti interessati. Fai emergere il problema del film, la villa e i falsi alibi.
+- Atto III (25–35 minuti): consegna le lettere e gli 8 indizi; accertati che il plagio emerga da più fonti, non dal monologo di un solo giocatore. Lascia tempo agli scambi individuali.
+- Atto IV (20–30 minuti): distribuisci i 10 indizi finali; garantisci accesso alla catena P17/P22/P24/P32/P33/P40 e al ritrovamento del fascicolo. Poi chiedi una breve accusa motivata per ogni giocatore o squadra, leggi la soluzione e la lettera di Claudia.
+- Se il gruppo accusa Marcello già nell'atto II: non cambiare colpevole; chiedi di dimostrare la conclusione usando prove, non intuizioni. Dai spazio ai moventi di Elena, Alessandro, Elia e Pietro.
+- Se una prova essenziale viene trattenuta: dopo alcuni minuti mandala anche a un altro giocatore o a tutti, con «Invia ad altri», motivandola come informazione ricostruita dalla narratrice. Non eliminare P40 per aumentare la difficoltà.
+- Se un testimone è passivo: invitalo a dire cosa vide e cosa non poté vedere, senza suggerire la risposta.
+- Non incoraggiare manomissioni, perquisizioni reali, lettura di telefoni altrui o contatti fisici: tutto avviene mediante le carte e l'interpretazione.
+- L'ora reale della cena non deve coincidere con quella fittizia; il finale può essere anticipato o posticipato rispetto al brindisi reale.
 
-## 3. Regolare la difficoltà durante la serata
+### Il fascicolo e la busta
 
-- **Sono fuori strada:** invia un indizio 🔑.
-- **Sospettano troppo presto di Marcello:** invia P10, P12, P16, P18, P29 o P36, che spostano i sospetti.
-- **Vuoi una partita molto difficile:** non inviare P40, oppure tienilo per ultimo. Senza, però, Alessandro resta un colpevole plausibile.
-- **Non inviare insieme** P17 e P22: lascia passare un po' di tempo.
+- Dopo P32, se i giocatori chiedono di controllare la sala lettura, la narratrice autorizza la verifica e legge: «Dietro i volumi è stato recuperato il fascicolo dell'autobiografia, privo di un frammento finale. Il bordo dello strappo combacia con la pagina trovata nello studio». Se nessuno lo richiede, rendilo pubblico alla fine dell'atto IV, **prima** delle accuse.
+- La busta di Claudia nella giacca di Alberto viene annunciata dopo la soluzione, come epilogo emotivo; non è necessaria per individuare l'assassino.
 
 ## 4. I testi
 
-**A chi vanno:** un indizio che accusa qualcuno non va a chi lo nasconderebbe, ma a chi ha interesse a usarlo. Fanno eccezione quelli che il proprietario vuole mostrare: per difendersi (P27, P34, P36) o per avere ragione (P04, P08, P15, P26).
+### Atto 1
 
-🔑 = serve per la soluzione. ✏️ = cambiato rispetto al kit (testo, destinatario o momento). 🆕 = nuovo.
-Ho tolto da tutte le carte i commenti che suggerivano come interpretarle.
+| | A chi | Tipo | Testo |
+|---|---|---|---|
+| **P01** 🔑 | Roberto | Fotografia | Festival letterario, luglio 2005. Claudia Ferrante, con un ciondolo ovale; alle sue spalle Alberto, Marta e Marcello. Marcello porta occhiali dalla montatura scura. Sul retro: «Non dimenticare questa sera». |
+| **P02** 🔑 | Laura | Dedica | Su un foglio custodito fra le carte lasciate da Claudia: «A M., perché alcune storie meritano di essere vissute prima ancora di essere scritte. C., luglio 2005». |
+| **P03** | Adele | Chat | Visto sul telefono di Laura, 31/12, 16:18. Alessandro a Laura: «Mamma, parlaci. Se firma quel documento, per me è finita. Non può farmi questo dopo tutto quello che mi ha promesso». |
+| **P04** | Dario | Documento | La città senza ombre. Copione originale, settembre 2026: Dario Moretti. Bozza di contratto del 28 dicembre: autore Alberto Moretti. Campo firme ancora vuoto. |
+| **P38** | Giulio | Email | Dario, 27/12: «Se presenta il film a suo nome, mostrerò le bozze originali. Non può farlo anche a me. Se ti interessa ancora il progetto, sappi che non firmerò quel contratto». |
+| **P07** | Irene | Chat | Archivio messaggi di lavoro di Alberto, 31/12, 18:41. Alberto: «Elia, dobbiamo parlare con calma». Elia: «Hai avuto vent'anni. Stasera pagherai per quello che hai fatto a mia madre». Alberto: «Non conosci tutta la storia». |
+| **P08** | Alessandro | Testamento | Bozza recente non firmata: riduzione della quota di Alessandro, trasferimento di Villa Aurora e di parte dei beni alla Fondazione Moretti. Nota a margine: «Verificare contestazione V.». |
+| **P09** | Marcello | Documenti | Dossier relativo ad Alessandro Moretti: esposizione complessiva 280.000 euro; richiesta di proroga. Ricevuta di vendita all'antiquario, 2024: «Venditore: A. Moretti. Lotto 7: carte personali, dattiloscritto 2005, autore non indicato». |
+| **P13** | Pietro | Chat | Foto della chat visibile sul telefono di Giulio, 31/12, 18:55. Giulio: «Prima o poi parlerà». Adele: «Gli ho dato tempo fino al brindisi. Domani non potrà più farci niente». |
+| **P14** | Elena | Accordo | Pietro Gentile ed Editrice Aurora Nuova, 25/12/2026. Anticipo versato per un dossier esclusivo; saldo alla consegna del materiale. L'accordo impone esclusività. In calce, appunto di Elena: «Ho visto un'altra proposta con lo stesso titolo». |
+| **P15** | Elia | Dattiloscritto | L'ultima pagina, Claudia Ferrante, novembre 2005: «Ogni casa contiene una stanza che nessuno visita più, e ogni memoria una porta che nessuno ha il coraggio di aprire». Il brano corrisponde a quello del romanzo di Alberto del 2006. Ricevuta di acquisto presso l'antiquario, 2024: lotto 7, venditore «Moretti». |
+| **P26** | Vittorio | Atto e lettera | Cessione della quota di Villa Aurora, testimone Roberto Valenti. Allegata nota privata di Alberto: «Quando sarà passato questo periodo, ti restituirò ciò che è tuo». Contestazione ancora aperta, diritti da accertare. |
+| **P39** | Marta | Articolo | «Adele Monti, la musa che non perdona». Intervista del 2026: «Moretti ha usato cose che gli avevo confidato. Ho conservato documenti che non credo vorrebbe vedere pubblicati». |
 
-### Atto 1: indizi iniziali (già presenti all'ingresso)
+### Atto 2
 
-| | A chi | Testo |
-|---|---|---|
-| **P01** 🔑✏️ | Roberto | *Foto.* Festival letterario, luglio 2005. Claudia, con un ciondolo ovale; dietro di lei Alberto, Marta e Marcello, con gli occhiali. |
-| **P02** 🔑✏️ | Laura | *Lettera.* «A M., perché alcune storie meritano di essere vissute prima ancora di essere scritte. Claudia, luglio 2005.» |
-| **P03** | Adele | *Chat, 31/12, 16:18.* Alessandro: «Mamma, devi parlargli. Se firma quel documento, per me è finita. Non può farmi questo dopo tutto quello che mi ha promesso.» |
-| **P04** | Dario | *Documento.* Sceneggiatura "La città senza ombre", settembre 2026, autore Dario Moretti. Bozza di contratto del 28 dicembre: autore Alberto Moretti. Non firmata. |
-| **P38** ✏️ | Giulio | *Mail, 27/12.* Dario: «Se mio padre presenta il progetto a suo nome, mostrerò le bozze originali e farò saltare il contratto. Non può farlo anche a me.» |
-| **P07** ✏️ | Irene | *Chat, 31/12.* 18:41 Alberto: «Elia, dobbiamo parlare con calma.» 18:43 Elia: «Hai avuto vent'anni. Stasera pagherai per quello che hai fatto a mia madre.» 18:45 Alberto: «Non conosci tutta la storia.» |
-| **P08** ✏️ | Alessandro | *Documento.* Bozza di testamento, non firmata: la quota di Alessandro viene ridotta e parte del patrimonio, villa compresa, passa alla Fondazione Moretti, diretta da Elena. |
-| **P09** ✏️ | Marcello | *Documento.* Alessandro Moretti: debiti per 280.000 euro e richiesta privata di proroga. Allegato: elenco delle carte di Alberto vendute a un antiquario, tra cui «un dattiloscritto del 2005, autore non indicato». |
-| **P13** ✏️ | Pietro | *Chat, 30/12, 23:11.* Giulio: «Non possiamo continuare così. Prima o poi parlerà.» Adele: «Gli ho dato tempo fino a stasera. Domani non sarà più un problema nostro.» |
-| **P14** ✏️ | Elena | *Documento, 25/12.* Accordo tra Pietro Gentile ed Editrice Aurora Nuova: compenso per materiale esclusivo su Alberto Moretti, alla consegna del dossier. |
-| **P15** ✏️ | Elia | *Dattiloscritto, novembre 2005.* "L'ultima pagina", di Claudia Ferrante. «Ogni casa contiene una stanza che nessuno visita più, e ogni memoria una porta che nessuno ha il coraggio di aprire.» Lo stesso passaggio è nel romanzo pubblicato da Alberto nel 2006. Allegata la ricevuta dell'antiquario: «venditore: Moretti». |
-| **P26** ✏️ | Vittorio | *Documento.* Atto con cui Alberto acquisì la quota di Villa Aurora di Vittorio. Testimone: Roberto Valenti. Allegata la richiesta di revisione: la causa è ancora aperta. |
-| **P39** 🆕 | Marta | *Giornale.* «Adele Monti, la musa che non perdona». L'attrice sull'ultimo romanzo di Moretti: «Ha messo in piazza cose che gli avevo confidato. Prima o poi qualcuno gli presenterà il conto.» |
+| | A chi | Tipo | Testo |
+|---|---|---|---|
+| **P05** | Giulio | Chat e allegato | 22:48 Giulio: «Parliamo del mio contratto prima del brindisi?». 22:51 Marcello: «Domani. Stasera non è aria». 22:52 Giulio: «Il film di Dario non può aspettare». 22:54 Marcello: «Lo so». Nel tuo dossier personale conservi anche una copia della richiesta di credito di Alessandro, con la firma di Alberto; Alessandro te la mostrò quando ti chiese un prestito di 40.000 euro. Non sai se la firma sia autentica. |
+| **P10** | Pietro | Foto ritagliata | Elia davanti alla porta dello studio. Foto ritagliata, presa dal telefono di Giulio: l'ora non si vede. |
+| **P12** | Alessandro | Polizza e movimenti | Polizza vita intestata ad Alberto, sottoscritta anni prima, beneficiaria Elena. Allegato: estratto dei movimenti della fondazione, royalties di L'ultima pagina tra le entrate; trasferimento recente verso un conto personale di Elena, causale «rimborso da verificare». |
+| **P16** | Elena | Registro | 18/04/2006: 12.000 euro, Marta De Luca, anticipo primo romanzo, richiesto da Alberto, registrato da Roberto. Trovato da Elena tra i vecchi conti di Alberto. Fra i prospetti si trovano voci di royalties classificate come consulenze, giustificativi non allegati. |
+| **P18** | Roberto | Ricordo | Alla premiazione del film tratto da L'ultima pagina furono consegnate tre paia di gemelli argentati identici ad Alberto, Marcello e Giulio. Oggi Alessandro portava quelli di Alberto. |
+| **P23** 🔑 | Irene | Registro fisso | Villa Aurora, telefono fisso: nessuna chiamata in entrata o uscita tra le 23:30 e le 23:55. Il registro riprende con la chiamata ai soccorsi dopo il ritrovamento. I cellulari sono senza servizio dalle 23:00; la connessione della villa non funziona. |
+| **P29** | Marcello | Vocale trascritto | Alberto a Marcello, 30/12: «Ho scoperto che Pietro sta offrendo a due editori i miei documenti. Se domani quelle pagine finiscono in altre mani, partirà una denuncia. Non autorizzare la pubblicazione». |
+| **P36** | Vittorio | Ricordo | Alle 23:20 sei entrato nello studio dal giardino con le scarpe bagnate. Alberto era vivo. Sulla scrivania c'erano una fotografia ancora nella cornice integra, un bicchiere con tracce di rossetto e alcune carte. |
 
-### Atto 2: i sospetti si allargano
+### Atto 3
 
-| | A chi | Testo |
-|---|---|---|
-| **P05** ✏️ | Giulio | *Chat, 31/12.* 22:48 Giulio: «Riusciamo a parlare del contratto prima del brindisi?» 22:51 Marcello: «Domani, con calma. Stasera non è aria.» 22:52 Giulio: «Problemi con Alberto?» 22:54 Marcello: «Li ha mezza villa, a quanto vedo.» |
-| **P10** ✏️ | Giulio | *Foto.* Elia davanti alla porta dello studio. La stampa è ritagliata e non mostra l'ora. |
-| **P12** ✏️ | Alessandro | *Documento.* Polizza sulla vita di Alberto Moretti. Beneficiaria: Elena Moretti. |
-| **P16** ✏️ | Roberto | *Documento.* Rinaldi Editore, registro dei pagamenti, 18/04/2006: 12.000 euro a Marta De Luca, «anticipo sul primo romanzo». Richiesto da Alberto Moretti, registrato da Roberto Valenti. |
-| **P18** | Roberto | *Taccuino.* A una premiazione Alberto, Marcello e Giulio ricevettero gemelli argentati identici. Stasera quelli di Alberto li indossava Alessandro. |
-| **P23** 🔑✏️ | Irene | *Documento.* Registro del telefono fisso della villa, 31/12: nessuna chiamata tra le 23:30 e le 23:55. |
-| **P29** ✏️ | Marcello | *Vocale di Alberto, 30/12.* «So che hai copiato i documenti. Se domani quelle pagine finiscono in altre mani, partirà una denuncia.» |
-| **P36** ✏️ | Vittorio | *Taccuino.* Alle 23:20 litigasti con Alberto nello studio. Venivi dal giardino e avevi le scarpe bagnate. La fotografia era ancora intera, sulla scrivania; accanto c'era un bicchiere. |
+| | A chi | Tipo | Testo |
+|---|---|---|---|
+| **P06** 🔑 | Laura | Ricordo | Nell'autunno del 2006 Claudia ti disse: «Ho scoperto che lui non mi aveva tradita. Gli ho scritto, ma continuo ad aspettare una risposta che non arriva». Alberto le aveva detto che il destinatario non voleva più sentirla. Non ti rivelò il nome. |
+| **P19** | Laura | Lettera | Claudia a Marta, febbraio 2006, copia affidata a Laura: «Ti avevo chiesto soltanto di leggere il mio manoscritto, non di consegnarlo ad Alberto. Era l'unica cosa che avevo fatto completamente mia. Perché l'hai fatto?». |
+| **P20** 🔑 | Vittorio | Ricordo | Estate 2005, passeggiata lontano dal festival: Claudia, con il suo ciondolo ovale, teneva per mano un uomo dai capelli scuri, con occhiali dalla montatura scura. Non era Alberto. Non hai visto chiaramente il volto. |
+| **P21** 🔑 | Dario | Ricordo | Alle 23:34 Alberto stava aggiungendo un passaggio all'inserto finale dell'autobiografia. Ti disse: «Questa parte non l'ha letta ancora nessuno». Ti allontanasti senza leggere il testo. |
+| **P22** 🔑 | Elia | Frammento | Pagina lacerata trovata sul pavimento nello studio. Intestazione: «Inserto finale, versione 23:36». Testo: «Per anni ho permesso che due persone credessero di essere state tradite. Non il libro: una porta fatta di carta che non si è mai aperta». La pagina è interrotta da uno strappo. |
+| **P31** | Elia | Lettera | Alberto a Laura, 2006: «Ti chiedo di non testimoniare sull'origine del libro. Alessandro ha bisogno di stabilità, e il nostro accordo dipende da questo». Sul retro una nota di Laura: «Claudia mi aveva chiesto di aiutarla». |
+| **P35** | Roberto | Contratto | L'ultima pagina, 2006: Alberto Moretti dichiara di essere l'unico autore e garantisce all'editore l'originalità. Firma Alberto Moretti, controfirma Marcello Rinaldi. Non ci sono riferimenti a Claudia. |
+| **P37** | Elena | Messaggio | Alberto, 30/12, inviato a Marcello, Dario, Vittorio e Marta: «A ciascuno devo una verità. Vi mando soltanto le pagine che vi riguardano. Non vi chiedo di perdonarmi». Allegati: quattro estratti, tutti precedenti all'inserto finale del 31/12; i contenuti privati non sono visibili. |
 
-### Atto 3: il passato
+### Atto 4
 
-Qui vanno anche le 13 lettere di Alberto (vedi sezione 6).
-
-| | A chi | Testo |
-|---|---|---|
-| **P06** 🔑✏️ | Laura | *Taccuino.* Nel 2006 Claudia ti disse: «Continuo ad aspettare una risposta che non arriva». Alberto le aveva assicurato che quella persona non voleva più saperne di lei. Non ti disse mai chi fosse. |
-| **P19** | Laura | *Lettera, febbraio 2006.* «Non riesco a capire come tu abbia potuto consegnargli quelle pagine. Ti avevo chiesto soltanto di leggerle, non di decidere del loro destino. Claudia» |
-| **P20** 🔑✏️ | Vittorio | *Taccuino.* Estate 2005: lontano dal festival vedesti Claudia passeggiare mano nella mano con un uomo. Era distante: capelli scuri, occhiali. Non era Alberto. |
-| **P21** 🔑✏️ | Dario | *Taccuino.* Alle 23:34 Alberto stava aggiungendo un passaggio all'ultima pagina dell'autobiografia. Ti disse: «Questo non l'ha ancora letto nessuno». Non te lo mostrò. |
-| **P22** 🔑 | Laura | *Dattiloscritto trovato nello studio.* «Per anni ho lasciato che due persone credessero di essere state tradite l'una dall'altra.» Il resto della pagina manca. |
-| **P31** ✏️ | Elia | *Lettera di Alberto a Laura.* «Ti chiedo di non parlare dell'origine del libro. Alessandro ha bisogno di stabilità, e il nostro accordo dipende da questo.» |
-| **P35** ✏️ | Roberto | *Documento, 2006.* Contratto de "L'ultima pagina". Alberto Moretti dichiara alla casa editrice di esserne l'unico autore. |
-| **P37** ✏️ | Elena | *Messaggio di Alberto, 30/12, 16:12, inviato a Marcello, Dario, Vittorio e Marta.* «A ognuno di voi devo una verità. Vi mando le pagine che vi riguardano. Non ho il diritto di chiedervi di perdonarmi.» Gli allegati non si aprono. |
-
-### Atto 4: la stretta finale
-
-| | A chi | Testo |
-|---|---|---|
-| **P17** 🔑✏️ | Pietro | *Taccuino, 23:51, salone.* Una voce d'uomo alle tue spalle, vicino al camino: «Non è un libro che separa due persone. È una lettera che non arriva.» C'era musica e non ti sei voltato. Il corpo non era ancora stato trovato. |
-| **P24** 🔑✏️ | Giulio | *Tre foto dal tuo telefono, tutte in salone.* 23:44, il tavolo del brindisi. 23:47, Irene con i calici. 23:51, un selfie vicino al camino con Marcello e Alessandro. |
-| **P25** | Pietro | *Documento, 29/12.* «Il 2 gennaio renderò pubblici i documenti che dimostrano il contributo di Claudia Ferrante a L'ultima pagina.» |
-| **P27** ✏️ | Elena | *Documento, 22/12.* Bozza di accordo di separazione tra Elena e Alberto. Incontro fissato per gennaio. |
-| **P28** ✏️ | Giulio | *Foto.* L'originale dello scatto di Elia davanti allo studio: 31/12/2026, ore 23:14. |
-| **P30** ✏️ | Dario | *Taccuino.* Dalle 23:42 alle 23:45 circa eri con Elia nel salone piccolo. Poi vi siete separati. |
-| **P32** 🔑✏️ | Adele | *Taccuino.* Dopo le 23:43 ti sei fermata qualche minuto nel corridoio. Sono passati Marcello e, in un altro momento, Alessandro, che era vicino all'archivio. Non ricordi in che ordine, né da quale porta uscisse Marcello. |
-| **P33** 🔑✏️ | Irene | *Taccuino.* Alle 23:37 consegnasti ad Alberto, nello studio, l'unica copia dell'ultima versione, appena stampata. Era vivo. Nessun altro ne aveva una. |
-| **P34** | Adele | *Chat.* Adele: «Gli ho dato tempo fino a stasera. Domani non sarà più un problema nostro.» Giulio: «Hai già parlato con l'avvocato?» Adele: «Sì, se non ritira quelle pagine partirà la diffida.» |
-| **P40** 🔑🆕 | Marta | *Taccuino.* Eri in biblioteca. Dalle 23:40, per una decina di minuti, dall'archivio accanto venivano rumori di cassetti e scatole spostate, quasi senza pausa. Non sai chi fosse. |
-
-P11, il gemello, resta nella scena del crimine, dove ora c'è anche l'arma (vedi `STORIA.md`).
-
-**Totale:** 39 indizi, cioè 13 iniziali e 26 da inviare, più 13 lettere.
+| | A chi | Tipo | Testo |
+|---|---|---|---|
+| **P17** 🔑 | Pietro | Testimonianza | Alle 23:51 eri accanto al camino, rivolto verso il tavolo. Nel piccolo gruppo immediatamente alle tue spalle c'erano tre uomini; uno pronunciò distintamente, a mezza voce: «Non il libro: una porta fatta di carta che non si è mai aperta». La musica ti impedì di riconoscere la voce. Ti spostasti subito senza voltarti. Irene non aveva ancora trovato il corpo. |
+| **P24** 🔑 | Giulio | Filmato e selfie | Ripresa fissa del salone, continua e senza tagli, 23:43–23:55, con tre foto dal telefono di Giulio (23:44, 23:47, 23:51). Giulio entra alle 23:43 e resta sempre in campo. Alle 23:47 si vede Irene con i calici. Intorno alle 23:50 arrivano insieme Marta e Alessandro. Poco prima delle 23:51 entra Marcello, da solo. Alle 23:51 Marcello, Alessandro e Giulio si fanno un selfie al camino, alle spalle di Pietro: accanto a lui non ci sono altri uomini. Nessuno dei tre esce fino all'allarme. |
+| **P25** | Pietro | Documento | Dichiarazione preparata e firmata da Elia Ferrante, 29/12: «Il 2 gennaio renderò pubblici i documenti che dimostrano che il manoscritto de L'ultima pagina apparteneva a Claudia Ferrante». Non è una confessione né una minaccia fisica. |
+| **P27** | Elena | Documento | Bozza di separazione, 22/12; incontro con gli avvocati già fissato per gennaio. Nota dell'avvocato: «I trasferimenti patrimoniali e le posizioni della fondazione dovranno essere ricostruiti separatamente». |
+| **P28** | Giulio | Foto originale | Originale dello scatto di Elia davanti alla porta: 31/12/2026, 23:14. Elia appare davanti alla porta chiusa. |
+| **P30** | Dario | Ricordo | Dalle 23:42 alle 23:45 eri con Elia nel salone piccolo. Vi siete separati subito dopo. Hai controllato l'orologio perché dovevate raggiungere gli altri per il brindisi. |
+| **P32** 🔑 | Adele | Testimonianza | Dopo le 23:43 ti fermasti in corridoio. Più tardi, poco prima di tornare in salone, vedesti un uomo entrare nella sala lettura con delle carte in mano e uscirne subito dopo a mani vuote. Portava giacca scura e papillon nero. Il volto non lo vedesti. |
+| **P33** 🔑 | Irene | Testimonianza e confronto | 23:25: consegnata a Pietro la versione precedente. 23:36: revisione dell'inserto finale registrata nella stampa. 23:37: consegnata nello studio ad Alberto l'unica stampa dell'inserto, senza leggerla. Alberto era vivo. La versione precedente di Pietro non contiene il nuovo inserto; nessun invio o ulteriore stampa del nuovo inserto risulta dal registro di Irene. |
+| **P34** | Adele | Chat completa e registrazione trascritta | Seguito della chat con Giulio, 31/12: Giulio: «Hai già parlato con l'avvocato?». Adele: «Sì: se non ritira quelle pagine, il 2 gennaio parte la diffida». Allegato separato conservato da Adele: trascrizione della registrazione del festival, luglio 2005. Presentatore: «Adele Monti leggerà un brano inedito di Claudia Ferrante». Adele legge un brano che comprende: «Ogni casa contiene una stanza che nessuno visita più, e ogni memoria una porta che nessuno ha il coraggio di aprire». |
+| **P40** 🔑 | Marta | Testimonianza | Entrasti nell'archivio con Alessandro poco prima delle 23:37; mentre tu cercavi le carte del 2005 lui cercava un testamento. Siete rimasti insieme, a consultarvi e scambiarvi scatole di documenti, fino alle 23:50. Avete raggiunto insieme il salone, dove lui si è unito agli altri al camino. Non avete lasciato l'archivio separatamente. Alessandro può confermare il tuo racconto. |
 
 ## 5. Cosa significa ogni indizio
 
-Solo per la narratrice: i giocatori vedono il testo, mai questa tabella.
-
 | | Cosa fa pensare | Cosa significa davvero | Chi mette in gioco |
 |---|---|---|---|
-| **P01** | Un ricordo innocuo | Claudia, Marta, Alberto e Marcello si conoscevano già. Marcello è l'uomo con gli occhiali | Marta, Marcello |
-| **P02** | «M.» sembra Marta, l'amica di Claudia | È per Marcello: era la loro storia d'amore | Marta, Marcello |
-| **P03** | Alessandro è disperato per i soldi | Vero, ma chiedeva aiuto alla madre | Alessandro |
-| **P04** | Dario aveva un motivo per odiare il padre | Alberto rubava ancora, come aveva fatto con Claudia | Dario, Irene |
-| **P38** | Dario minaccia il padre | Voleva smascherarlo. «Anche a me» dice che sapeva di Claudia | Dario, Elia |
-| **P07** | Elia annuncia una vendetta | Parlava della denuncia pubblica | Elia |
-| **P08** | Alessandro ci perde, Elena ci guadagna | La bozza non era firmata | Alessandro, Elena, Vittorio |
-| **P09** | Alessandro è un ladro | Vero. E tra le carte c'era il manoscritto di Claudia | Alessandro, Elia |
-| **P13** | Adele e Giulio progettano qualcosa | Parlavano della diffida legale | Adele, Giulio |
-| **P14** | Pietro guadagna dalla morte di Alberto | Vendeva segreti, non ha ucciso | Pietro, Irene |
-| **P15** | Elia aveva la prova del furto, e un movente | Il plagio è reale. «Moretti» è Alessandro, non Alberto | Elia, Alessandro, Marta |
-| **P26** | Vittorio odiava il fratello | Aveva ragione lui, e Roberto lo sapeva | Vittorio, Roberto, Laura |
-| **P39** | Adele minaccia Alberto | Era pronta a fargli causa | Adele, Elena |
-| **P05** | Quasi niente: tutti ce l'hanno con Alberto | Marcello evitava l'argomento | Marcello, Giulio |
-| **P10** | Elia era sulla scena del delitto | La foto è di mezz'ora prima | Elia, Giulio |
-| **P12** | Elena incassa se Alberto muore | La polizza è vecchia | Elena |
-| **P16** | La casa editrice pagò Marta su richiesta di Alberto: perché proprio lui? | Era la ricompensa di Alberto per il manoscritto di Claudia. Marcello credeva a un normale anticipo | Marta, Roberto |
-| **P18** | Il gemello perso è di uno di questi tre | È di Marcello, ma da solo non lo prova | Alessandro, Giulio, Marcello |
-| **P23** | Chi dice che telefonava mente | Mentono in due: Marcello ed Elena | Marcello, Elena |
-| **P29** | Pietro rischiava la rovina | Vero, ma la minaccia riguardava i documenti | Pietro, Irene |
-| **P36** | Vittorio è stato nello studio | Alle 23:20 Alberto era vivo e la foto era intera: la lite violenta è venuta dopo | Vittorio, Laura |
-| **P06** | Una vecchia storia d'amore finita male | Alberto aveva bloccato la lettera di Claudia | Laura, Marcello |
-| **P19** | Marta tradì Claudia | È così, ed Elia non lo sa | Marta, Elia |
-| **P20** | Claudia aveva un amante | Era Marcello. Anche Pietro porta gli occhiali, ma nel 2005 aveva 17 anni | Vittorio, Marcello, Pietro |
-| **P21** | Alberto aveva un ultimo segreto | Alle 23:34 quella frase la conosceva solo lui | Dario, Irene |
-| **P22** | Alberto parla di due persone, senza nomi | Sono Claudia e Marcello | Laura, Pietro |
-| **P31** | Laura ha coperto il plagio | Vero, per proteggere Alessandro | Laura, Elia |
-| **P35** | Marcello fu ingannato, o fu complice? | Fu ingannato. Lo difende dal plagio, ma gli dà un movente | Marcello, Marta |
-| **P37** | In quattro sapevano della confessione | Solo a uno Alberto aveva rovinato la vita | Marcello, Dario, Vittorio, Marta |
-| **P17** | Qualcuno parlava di Claudia prima del delitto | Chi ha parlato aveva letto la pagina nello studio | Marcello, Alessandro, Giulio |
-| **P24** | I tre erano tranquilli in salone | Giulio c'era da prima; gli altri due sono arrivati dopo | Giulio, Alessandro, Marcello |
-| **P25** | Elia odiava Alberto | Aveva un piano diverso: denunciarlo | Elia |
-| **P27** | Elena voleva andarsene | Si separava già: non le serviva uccidere | Elena, Irene |
-| **P28** | Elia era davvero lì | Alle 23:14, ma Alberto era vivo fino alle 23:37 | Elia, Giulio |
-| **P30** | Dario ed Elia si coprono a vicenda | È vero, ma copre solo pochi minuti | Dario, Elia |
-| **P32** | O Marcello o Alessandro | Marcello usciva dalla sala lettura, dopo il delitto | Marcello, Alessandro, Adele |
-| **P33** | Irene è l'ultima ad averlo visto vivo | Fissa l'ora: il delitto è dopo le 23:37 | Irene, Dario |
-| **P34** | Adele e Giulio mentivano | Solo sulla loro relazione | Adele, Giulio |
-| **P40** | C'era qualcuno in archivio | Era Alessandro: non poteva essere nello studio | Marta, Alessandro |
+| **P01** | Ricordo del festival | Aiuta a interpretare P02 e P20; non identifica da sola l'amante. | Marta, Marcello |
+| **P02** | «M.» potrebbe essere Marta | Dedica a Marcello. P06 e P20 ricostruiscono la relazione. | Marta, Marcello |
+| **P03** | Alessandro minaccia il padre | Disperazione per il testamento; P08, P09, P05. | Alessandro |
+| **P04** | Dario aveva un movente | Prova di tentata appropriazione, P38 e testimonianza Irene. | Dario, Irene |
+| **P38** | Dario minaccia una denuncia | La sua strategia era rivendicare la paternità del film. | Dario, Elia |
+| **P07** | Elia annuncia una vendetta | P25 lo chiarisce: parlava della denuncia pubblica del 2 gennaio. | Elia |
+| **P08** | Fondazione favorita | Bozza non firmata; R4 è una bozza precedente, non il testamento definitivo. | Alessandro, Elena, Vittorio |
+| **P09** | Alessandro vendeva carte | Lotto 7 si collega inequivocabilmente a P15. | Alessandro, Elia |
+| **P13** | Adele e Giulio minacciano Alberto | P34 chiarisce la diffida. | Adele, Giulio |
+| **P14** | Pietro trae profitto dallo scandalo | Doppia esclusiva e rischio economico, P29 e confessione. | Pietro, Irene |
+| **P15** | Elia ha prova e movente | Autorialità corroborata da P34; P09 chiarisce il venditore. | Elia, Alessandro, Marta |
+| **P26** | Vittorio è stato raggirato | Promessa, contenzioso e testimonianze; non stabilisce colpe giuridiche. | Vittorio, Roberto, Laura |
+| **P39** | Adele ha materiale compromettente | P34 chiarisce il materiale e la diffida. | Adele, Elena |
+| **P05** | Giulio contro Marcello, Alessandro indebitato | Contratto e richiesta di credito sospetta; la firma non è verificata dal documento. | Marcello, Giulio, Alessandro |
+| **P10** | Elia vicino allo studio | P28 fissa l'orario prima dell'inserto e della morte; non fornisce alibi successivo. | Elia, Giulio |
+| **P12** | Elena trae beneficio dalla morte | Polizza precedente e fondi da chiarire; P27 documenta la separazione. | Elena |
+| **P16** | Pagamenti opachi | Alberto premiò Marta per il manoscritto: lo chiariscono P19 e la lettera a Marta. Elena può chiedere conto a Roberto dei registri. | Marta, Roberto |
+| **P18** | Tre possibili proprietari del gemello | R1 non consente da solo di identificare il colpevole. | Alessandro, Giulio, Marcello |
+| **P23** | Marcello/Elena hanno alibi falsi | La rete non funziona, registro fisso vuoto; menzogna non equivale a omicidio. | Marcello, Elena |
+| **P29** | Pietro era minacciato | Alberto voleva bloccare le fughe di documenti; P14. | Pietro, Marcello |
+| **P36** | Vittorio e Laura nello studio | Impronte e bicchiere spiegati; cornice integra, Alberto vivo. | Vittorio, Laura |
+| **P06** | Lettera mai recapitata | P02/P20, passato di Claudia; non prova chi l'abbia trattenuta senza altri racconti. | Laura, Marcello |
+| **P19** | Marta consegnò il testo | P16 e lettera a Marta confermano il prezzo del tradimento. | Marta, Elia |
+| **P20** | Identikit incompleto | P01 e P02 rendono Marcello il candidato coerente, senza certezza isolata. | Vittorio, Marcello, Pietro |
+| **P21** | Esistenza di un nuovo passaggio | P33 e P22 stabiliscono la versione e la finestra temporale. | Dario, Irene |
+| **P22** | Frammento del fascicolo | Contiene esattamente la locuzione insolita di P17, non il nome dell'assassino. | Marcello, Pietro |
+| **P31** | Laura tacque sotto pressione | Completa il movente morale e le conoscenze di Elia. | Laura, Elia |
+| **P35** | Marcello pubblicò il libro | Garantisce solo che Alberto gli dichiarò l'autorialità; non esclude complicità. | Marcello, Marta |
+| **P37** | Quattro persone avvisate | Gli estratti sono precedenti e non includono il nuovo inserto. | Marcello, Dario, Vittorio, Marta |
+| **P17** | Una voce conosce la frase | La frase è identica a quella di P22, che esisteva solo nello studio dopo le 23:37 (P33). P24 dice chi c'era alle spalle di Pietro. | Marcello, Alessandro, Giulio |
+| **P24** | Tre uomini al camino | Giulio era in salone dalle 23:43, Alessandro arriva con Marta, Marcello arriva da solo. Nel selfie solo Marcello e Alessandro hanno il papillon nero. | Marcello, Alessandro, Giulio |
+| **P25** | Elia preparava la denuncia | Conferma l'alternativa non violenta; non prova l'innocenza. | Elia |
+| **P27** | Elena voleva separarsi | Conferma un progetto anteriore e altri interessi; non prova l'innocenza. | Elena, Irene |
+| **P28** | Ora della fotografia | Visita precedente alla stampa P33; nessuna conclusione sull'intera serata. | Elia, Giulio |
+| **P30** | Dario ed Elia erano insieme | Alibi parziale, non completo. | Dario, Elia |
+| **P32** | Un uomo in giacca scura e papillon nero | Sono vestiti così Marcello, Alessandro, Vittorio e Roberto. P17 e P24 restringono ai tre del camino, P40 esclude Alessandro: resta Marcello. Nella sala lettura c'è il fascicolo. | Marcello, Alessandro, Vittorio, Roberto |
+| **P33** | Inserto unico | P21/P22/P17, spiega perché la vecchia copia di Pietro non basta. | Irene, Pietro |
+| **P34** | Diffida e registrazione | Risolve P13; corroborazione indipendente del plagio P15. | Adele, Giulio, Elia |
+| **P40** | Marta e Alessandro confessano la ricerca | Alibi reciproco dall'inizio della finestra; arrivo al salone confermato da P24. | Marta, Alessandro |
 
 ## 6. Le lettere di Alberto
 
-Restano come nel kit, tranne quella a **Marcello**, che diceva "Tu, più di chiunque altro, hai il diritto di sapere". Nuovo testo:
-
-> «Abbiamo costruito insieme qualcosa di straordinario, e nessuno dei due ne conosceva davvero il prezzo. Ci sono verità che non ho avuto il coraggio di dirti. Vorrei farlo prima che l'anno finisca. Alberto.»
-
-## 7. Schede e cronologia
-
-Le 13 schede riscritte, la cronologia, la scena del crimine e il finale sono in [`STORIA.md`](STORIA.md).
+I testi delle 13 lettere sono in [`content/indizi.mjs`](content/indizi.mjs). Le scrive Alberto, che a volte minimizza o manipola: non sono la verità oggettiva. La lettera di Claudia è nel finale, in `STORIA.md`.

@@ -25,7 +25,7 @@ export const VistaIndizio = ({ indizio }: { indizio: Indizio }) => (
 function Oggetto({ indizio: x }: { indizio: Indizio }) {
   switch (x.style) {
     case 'foto':
-      return <div className="grid gap-5 px-1">{x.content.foto.map((f, i) => <Foto key={f.src + f.ora} {...f} i={i} />)}<p className="text-lg">{x.content.testo}</p></div>
+      return <div className="grid gap-5 px-1">{x.content.foto.map((f, i) => <Foto key={f.src + f.ora} {...f} i={i} />)}<p className="text-lg whitespace-pre-line">{x.content.testo}</p></div>
     case 'lettera':
       return (
         <article className="foglio lettera">
@@ -53,7 +53,7 @@ function Oggetto({ indizio: x }: { indizio: Indizio }) {
               </div>
             ))}
           </div>
-          {x.content.nota && <p className="border-t border-black/10 px-4 py-2 text-sm italic">{x.content.nota}</p>}
+          {x.content.nota && <p className="border-t border-black/10 px-4 py-3 leading-snug whitespace-pre-line">{x.content.nota}</p>}
         </article>
       )
     }
