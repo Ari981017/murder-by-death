@@ -12,6 +12,7 @@ const TRATTI = {
   chiudi: 'M6 6l12 12M18 6 6 18',
   avanti: 'M9 5l7 7-7 7',
   condividi: 'M12 15V3.5M8 7l4-3.5L16 7M7 10.5H5V20.5h14v-10h-2',
+  puntini: 'M5 12h.01M12 12h.01M19 12h.01',
   aggiungi: 'M4 4h16v16H4zM12 8v8M8 12h8',
   spunta: 'M5 12.5l4.5 4.5L19 7',
   invia: 'M4 12 20 4.5 14.5 20l-3.5-6.5z',
