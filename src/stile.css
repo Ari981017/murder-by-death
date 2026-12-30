@@ -1,0 +1,68 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-notte: #0b1422;
+  --color-notte-2: #13213a;
+  --color-notte-3: #1d3050;
+  --color-oro: #d3ad66;
+  --color-oro-chiaro: #ecd6a8;
+  --color-carta: #f4e9d1;
+  --color-inchiostro: #2b2118;
+  --color-vino: #8f2434;
+  --color-nebbia: #a9b6c9;
+  --font-titolo: 'Playfair Display', Georgia, serif;
+  --font-testo: 'Alegreya Sans', system-ui, sans-serif;
+  --font-lettera: 'Cormorant Garamond', Georgia, serif;
+  --font-mano: 'Caveat', cursive;
+  --font-macchina: 'Special Elite', 'Courier New', monospace;
+}
+
+@layer base {
+  html { background: var(--color-notte); color: #e9edf3; font-family: var(--font-testo); font-size: 17px; -webkit-text-size-adjust: 100%; }
+  body { min-height: 100dvh; background: radial-gradient(120% 60% at 50% 0, #1a2c4a 0, transparent 70%) fixed; }
+  button { cursor: pointer; touch-action: manipulation; }
+  button:disabled { cursor: default; }
+  :focus-visible { outline: 2px solid var(--color-oro); outline-offset: 2px; }
+}
+
+@layer components {
+  .titolo { font-family: var(--font-titolo); font-weight: 700; color: var(--color-oro-chiaro); line-height: 1.15; }
+  .etichetta { font-size: .74rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--color-oro); }
+  .riquadro { background: color-mix(in srgb, var(--color-notte-2) 88%, transparent); border: 1px solid color-mix(in srgb, var(--color-oro) 26%, transparent); border-radius: 14px; }
+  .bottone { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 46px; padding: .5rem 1rem; border-radius: 10px; font-weight: 700; line-height: 1.15; transition: filter .15s, opacity .15s; }
+  .bottone:active { filter: brightness(.88); }
+  .bottone:disabled { opacity: .5; }
+  .oro { background: linear-gradient(#e3c283, #c3994d); color: #23180a; }
+  .bordo { border: 1px solid color-mix(in srgb, var(--color-oro) 55%, transparent); color: var(--color-oro-chiaro); }
+  .vino { background: var(--color-vino); color: #fff; }
+  .campo { width: 100%; min-height: 48px; border-radius: 10px; padding: .5rem .9rem; font-size: 1rem; background: #0d1829; border: 1px solid #3a4d6d; color: #fff; }
+
+  /* Indizi */
+  .foglio { position: relative; color: var(--color-inchiostro); box-shadow: 0 14px 34px #0009; }
+  .lettera { font-family: var(--font-lettera); font-size: 1.42rem; line-height: 1.42; font-weight: 500; font-style: italic; padding: 2rem 1.5rem 1.8rem; border-radius: 3px;
+    background: radial-gradient(90% 60% at 85% 100%, #a9793a55, transparent 60%), radial-gradient(60% 50% at 0 0, #b88a4a4d, transparent 65%), linear-gradient(#0000 49.7%, #7a552422 50%, #0000 50.6%), #ecd9b0; }
+  .documento { background: #f8f4ea; border-radius: 3px; padding: 1.6rem 1.3rem; border-top: 7px double #37465e; }
+  .taccuino { font-family: var(--font-mano); font-size: 1.62rem; line-height: 2.1rem; padding: 2.4rem 1.2rem 1.6rem 3rem; border-radius: 4px 12px 12px 4px; color: #23345c;
+    background: linear-gradient(90deg, #0000 2.35rem, #c4545e88 2.35rem, #c4545e88 2.45rem, #0000 2.45rem), repeating-linear-gradient(#0000 0 2.03rem, #8fa8c477 2.03rem 2.1rem), #fdf8e6; }
+  .macchina { font-family: var(--font-macchina); font-size: 1.05rem; line-height: 1.75; padding: 2rem 1.4rem; background: radial-gradient(70% 40% at 100% 0, #c9a86a44, transparent), #f3ead3; border-radius: 2px; }
+  .giornale { font-family: var(--font-lettera); padding: 1.2rem 1.1rem 1.4rem; background: #e6dfcd; clip-path: polygon(0 1%, 7% 0, 21% .8%, 39% 0, 58% 1%, 77% 0, 100% .8%, 99.4% 34%, 100% 66%, 99.2% 99%, 81% 100%, 60% 99.2%, 37% 100%, 16% 99%, 0 100%, .7% 62%, 0 30%); }
+  .istantanea { background: #fbf8f0; padding: .7rem .7rem .9rem; border-radius: 3px; }
+}
+
+@keyframes arriva { from { transform: translateY(-120%); } }
+@keyframes sale { from { transform: translateY(24px); opacity: 0; } }
+.arriva { animation: arriva .45s cubic-bezier(.2, .9, .3, 1.15); }
+.sale { animation: sale .28s ease-out; }
+@media (prefers-reduced-motion: reduce) { .arriva, .sale { animation: none; } }
+
+/* Testi della storia, per la narratrice */
+.prosa { line-height: 1.45; }
+.prosa :is(p, ul, ol, blockquote, table) { margin-top: .8rem; }
+.prosa h3 { font-family: var(--font-titolo); font-size: 1.15rem; color: var(--color-oro-chiaro); margin-top: 1.3rem; }
+.prosa ul { list-style: disc; padding-left: 1.2rem; }
+.prosa ol { list-style: decimal; padding-left: 1.4rem; }
+.prosa li { margin-top: .45rem; }
+.prosa blockquote { border-left: 3px solid var(--color-oro); padding-left: 1rem; font-family: var(--font-lettera); font-size: 1.35rem; }
+.prosa table { width: 100%; font-size: .95rem; border-collapse: collapse; }
+.prosa :is(td, th) { border-bottom: 1px solid #ffffff22; padding: .45rem .5rem .45rem 0; text-align: left; vertical-align: top; }
+.prosa strong { color: var(--color-oro-chiaro); }
