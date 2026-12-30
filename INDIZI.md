@@ -58,7 +58,7 @@ Ho tolto da tutte le carte i commenti che suggerivano come interpretarle.
 | **P05** ✏️ | Giulio | *Chat, 31/12.* 22:48 Giulio: «Riusciamo a parlare del contratto prima del brindisi?» 22:51 Marcello: «Domani, con calma. Stasera non è aria.» 22:52 Giulio: «Problemi con Alberto?» 22:54 Marcello: «Li ha mezza villa, a quanto vedo.» |
 | **P10** ✏️ | Giulio | *Foto.* Elia davanti alla porta dello studio. La stampa è ritagliata e non mostra l'ora. |
 | **P12** ✏️ | Vittorio | *Documento.* Polizza sulla vita di Alberto Moretti. Beneficiaria: Elena Moretti. |
-| **P16** ✏️ | Roberto | *Documento.* Registro editoriale, 18/04/2006: Marta De Luca, 12.000 euro, «anticipo editoriale». |
+| **P16** ✏️ | Roberto | *Documento.* Rinaldi Editore, registro dei pagamenti, 18/04/2006: 12.000 euro a Marta De Luca, «anticipo sul primo romanzo». Richiesto da Alberto Moretti, registrato da Roberto Valenti. |
 | **P18** | Alessandro | *Taccuino.* A una premiazione Alberto, Marcello e Giulio ricevettero gemelli argentati identici. Stasera quelli di Alberto li indossavi tu. |
 | **P23** 🔑✏️ | Irene | *Documento.* Registro del telefono fisso della villa, 31/12: nessuna chiamata tra le 23:30 e le 23:55. |
 | **P29** ✏️ | Pietro | *Vocale di Alberto, 30/12.* «So che hai copiato i documenti. Se domani quelle pagine finiscono in altre mani, partirà una denuncia.» |
@@ -120,7 +120,7 @@ Solo per la narratrice: i giocatori vedono il testo, mai questa tabella.
 | **P05** | Quasi niente: tutti ce l'hanno con Alberto | Marcello evitava l'argomento | Marcello, Giulio |
 | **P10** | Elia era sulla scena del delitto | La foto è di mezz'ora prima | Elia, Giulio |
 | **P12** | Elena incassa se Alberto muore | La polizza è vecchia | Elena |
-| **P16** | Marta fu pagata per qualcosa | Era il prezzo del manoscritto di Claudia | Marta, Roberto |
+| **P16** | La casa editrice pagò Marta su richiesta di Alberto: perché proprio lui? | Era la ricompensa di Alberto per il manoscritto di Claudia. Marcello credeva a un normale anticipo | Marta, Roberto |
 | **P18** | Il gemello perso è di uno di questi tre | È di Marcello, ma da solo non lo prova | Alessandro, Giulio, Marcello |
 | **P23** | Chi dice che telefonava mente | Mentono in due: Marcello ed Elena | Marcello, Elena |
 | **P29** | Pietro rischiava la rovina | Vero, ma la minaccia riguardava i documenti | Pietro, Irene |

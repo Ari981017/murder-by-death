@@ -162,7 +162,7 @@ La parte *Pubblico* è quella che tutti leggono nell'elenco dei personaggi. Il r
 - **I tuoi legami:**
   - **Laura:** l'amore della tua vita. Questa volta vorresti non nasconderti.
   - **Vittorio:** facesti da testimone quando cedette la villa. Sapevi che era un'ingiustizia.
-  - **Marta:** registrasti tu il suo pagamento del 2006. Ti sembrò strano.
+  - **Marta:** nel 2006 registrasti tu i 12.000 euro che la casa editrice le pagò su richiesta di Alberto. Ti sembrò strano.
   - **Alessandro:** non sa di te e sua madre.
   - **Marcello:** vecchio collega, sempre gentile e sempre un po' triste.
 - **Missioni:** proteggi il segreto di Laura. Raccogli due racconti sul passato di Claudia.
@@ -261,7 +261,7 @@ La parte *Pubblico* è quella che tutti leggono nell'elenco dei personaggi. Il r
   - **Marcello:** pubblicò il libro rubato: sei convinta che fosse complice.
   - **Laura:** era amica di Claudia. Temi che sappia di te.
   - **Pietro:** fa troppe domande sul 2006.
-  - **Roberto:** fu lui a registrare il tuo pagamento.
+  - **Roberto:** fu lui a registrare i 12.000 euro che Alberto ti fece avere dalla casa editrice nel 2006.
   - **Vittorio:** sapete entrambi di aver ricevuto un messaggio di scuse da Alberto.
 - **Missioni:** fai emergere la colpa di Alberto nel plagio. Non far scoprire a Elia il tuo ruolo, oppure ottieni il suo perdono.
 
