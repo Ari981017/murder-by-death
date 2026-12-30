@@ -1,3 +1,4 @@
+import { chiE } from '../lib/chi'
 import { nomeProprio, ritratto } from '../lib/supabase'
 import type { Personaggio, Scheda } from '../lib/tipi'
 
@@ -31,7 +32,7 @@ export const SchedaSegreta = ({ s }: { s: Scheda }) => (
     ))}
     <section className="riquadro p-4">
       <h2 className="etichetta mb-3">I tuoi legami</h2>
-      <ul className="grid gap-3.5">{s.bonds.map((b) => <li key={b.chi} className="flex items-start gap-3"><Volto id={b.chi} className="size-12" /><p className="leading-snug"><b className="block text-oro-chiaro capitalize">{b.chi}</b>{b.testo}</p></li>)}</ul>
+      <ul className="grid gap-3.5">{s.bonds.map((b) => <li key={b.chi} className="flex items-start gap-3"><Volto id={b.chi} className="size-12" /><p className="leading-snug"><b className="text-lg text-oro-chiaro capitalize">{b.chi}</b><span className="mb-0.5 block text-[.95rem] text-nebbia">{chiE(b.chi, s.character_id)}</span>{b.testo}</p></li>)}</ul>
     </section>
     <section className="riquadro p-4"><h2 className="etichetta mb-1">Le tue missioni</h2><p className="text-lg leading-snug">{s.missions}</p></section>
   </div>
