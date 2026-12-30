@@ -63,7 +63,7 @@ Dopo l'invio l'indizio diventa sbiadito e mostra a chi è andato e se è stato l
 | **Documento ufficiale o stampa** | P04, P08, P09, P12, P14, P16, P23, P25, P26, P27, P35, P38 |
 | **Pagina di taccuino** (ricordi) | P06, P17, P18, P20, P21, P30, P32, P33, P36, P40 |
 | **Dattiloscritto** | P15, P22 |
-| **Ritaglio di giornale** | P39, nuovo indizio iniziale di Adele |
+| **Ritaglio di giornale** | P39, nuovo indizio iniziale di Marta |
 
 P11, il gemello, non si invia: è già nella scena del crimine.
 
