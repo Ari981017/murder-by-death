@@ -11,5 +11,5 @@ const migrazioni = readdirSync('supabase/migrations').sort().map((f) => readFile
 const chiavi = generateVAPIDKeys()
 
 writeFileSync('accessi-database.sql', [...migrazioni, readFileSync('supabase/seed.sql', 'utf8'), ...accessi.map(([n, p]) => `select public.crea_accesso('${n}', '${p}');`), "notify pgrst, 'reload schema';", ''].join('\n'))
-writeFileSync('accessi.txt', `LA LETTERA DI MEZZANOTTE: ACCESSI (non condividere questo file)\n\n${accessi.map(([n, p]) => `${n.padEnd(12)} ${p}`).join('\n')}\n\nVARIABILI PER NETLIFY\n\nVITE_SUPABASE_URL=        (la copi da Supabase)\nVITE_SUPABASE_KEY=        (la copi da Supabase: quella "publishable")\nVITE_VAPID_PUBLIC_KEY=${chiavi.publicKey}\nVAPID_PRIVATE_KEY=${chiavi.privateKey}\n`)
+writeFileSync('accessi.txt', `LA LETTERA DI MEZZANOTTE: ACCESSI (non condividere questo file)\n\n${accessi.map(([n, p]) => `${n.padEnd(12)} ${p}`).join('\n')}\n\nVARIABILI PER NETLIFY\n\nVITE_SUPABASE_URL=        (la copi da Supabase)\nVITE_SUPABASE_PUBLISHABLE_KEY=        (la copi da Supabase: quella "publishable")\nVITE_VAPID_PUBLIC_KEY=${chiavi.publicKey}\nVAPID_PRIVATE_KEY=${chiavi.privateKey}\n`)
 console.log('Creati accessi-database.sql e accessi.txt')

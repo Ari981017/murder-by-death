@@ -4,7 +4,8 @@ import { sendNotification, setVapidDetails } from 'web-push'
 // Manda la notifica ai telefoni. Usa i permessi di chi chiama: solo la narratrice può.
 export default async (req: Request) => {
   if (req.method !== 'POST') return new Response(null, { status: 405 })
-  const { VITE_SUPABASE_URL: url, VITE_SUPABASE_KEY: key, VITE_VAPID_PUBLIC_KEY: pub, VAPID_PRIVATE_KEY: priv } = process.env
+  const { VITE_SUPABASE_URL: url, VITE_VAPID_PUBLIC_KEY: pub, VAPID_PRIVATE_KEY: priv } = process.env
+  const key = process.env.VITE_SUPABASE_PUBLISHABLE_KEY || process.env.VITE_SUPABASE_KEY
   if (!url || !key || !pub || !priv) return Response.json({ errore: 'Configurazione mancante' }, { status: 500 })
 
   const autorizzazione = req.headers.get('authorization')
