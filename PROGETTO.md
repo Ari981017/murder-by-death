@@ -31,7 +31,7 @@ Ogni indizio mostra titolo, contenuto, destinatario previsto dalla storia e tre 
 | **Invia a più persone** | Si scelgono i nomi da un elenco |
 | **Invia a tutti** | Lo ricevono tutti e 13 |
 
-Dopo l'invio l'indizio diventa sbiadito, non è più cliccabile e mostra a chi è andato. Per farlo conoscere ad altri, si fa a voce.
+Dopo l'invio l'indizio diventa sbiadito e mostra a chi è andato e se è stato letto. Si può sempre rileggere e mandare anche ad altri che non ce l'hanno ancora.
 
 - 💡 **Conferma prima dell'invio** ("Inviare a Laura?"), perché non si può annullare.
 - 💡 **Simbolo 🔑 sugli indizi che servono alla soluzione** (elenco in `INDIZI.md`).
