@@ -95,22 +95,17 @@ export function Narratrice({ esci }: { esci: () => Promise<void> }) {
           <ul className="grid gap-3">
             {visibili.map((x) => {
               const g = d.guide.get(x.id)!, dati = perIndizio.get(x.id)
-              if (dati) return (
-                <li key={x.id} className="rounded-xl border border-white/10 px-4 py-3 opacity-55">
-                  <b className="font-titolo text-lg">{x.title}</b>
-                  <p className="flex items-center gap-1.5 text-sm"><Icona nome="spunta" className="size-4" />{dati.length === d.persone.length ? 'Tutti' : dati.map((c) => `${nome(c.character_id)}${c.read_at ? ' (letto)' : ''}`).join(', ')}, {ora(dati[0].sent_at)}{dati.length === d.persone.length && `, letto da ${dati.filter((c) => c.read_at).length}`}</p>
-                </li>
-              )
               const su = aperto === x.id
               return (
-                <li key={x.id} className="riquadro">
-                  <button className="flex w-full items-center gap-3 p-4 text-left" aria-expanded={su} onClick={() => setAperto(su ? null : x.id)}>
+                <li key={x.id} className={dati ? 'rounded-xl border border-white/10' : 'riquadro'}>
+                  <button className={`flex w-full items-center gap-3 p-4 text-left ${dati && !su ? 'opacity-60' : ''}`} aria-expanded={su} onClick={() => setAperto(su ? null : x.id)}>
                     <Volto id={g.suggested_character} />
                     <span className="flex-1">
                       <span className="etichetta">{NOMI_STILE[x.style]}, per {nome(g.suggested_character)}</span>
                       <b className="titolo block text-xl">{x.title}</b>
                       {g.is_key && <span className="text-[.95rem] text-oro-chiaro">🔑 Serve per la soluzione</span>}
                       {g.is_decoy && <span className="text-[.95rem] text-nebbia">🎭 Sposta i sospetti da Marcello</span>}
+                      {dati && <span className="flex items-start gap-1.5 text-sm"><Icona nome="spunta" className="mt-0.5 size-4" />{dati.length === d.persone.length ? `Dato a tutti, letto da ${dati.filter((c) => c.read_at).length}` : `Dato a ${dati.map((c) => `${nome(c.character_id)}${c.read_at ? ' (letto)' : ''}`).join(', ')}`}, {ora(dati[0].sent_at)}</span>}
                     </span>
                     <Icona nome="avanti" className={`size-5 text-oro transition-transform ${su ? '-rotate-90' : 'rotate-90'}`} />
                   </button>
@@ -122,12 +117,12 @@ export function Narratrice({ esci }: { esci: () => Promise<void> }) {
                         <div><dt className="etichetta">In realtà</dt><dd>{g.means}</dd></div>
                         <div><dt className="etichetta">Mette in gioco</dt><dd>{g.involves}</dd></div>
                       </dl>}
-                      {g.warning && <p className="mt-4 rounded-lg border border-oro/50 bg-oro/10 px-3 py-2">{g.warning}</p>}
-                      <div className="mt-5 grid grid-cols-2 gap-2">
+                      {!dati && g.warning && <p className="mt-4 rounded-lg border border-oro/50 bg-oro/10 px-3 py-2">{g.warning}</p>}
+                      {!dati && <div className="mt-5 grid grid-cols-2 gap-2">
                         <button className="bottone oro col-span-2 text-lg" onClick={() => setConferma({ indizio: x, a: [g.suggested_character] })}><Icona nome="invia" className="size-5" />Invia a {nome(g.suggested_character)}</button>
                         <button className="bottone bordo" onClick={() => setScelta({ indizio: x, a: [g.suggested_character] })}>A più persone</button>
                         <button className="bottone bordo" onClick={() => setConferma({ indizio: x, a: d.persone.map((p) => p.id) })}>A tutti</button>
-                      </div>
+                      </div>}
                     </div>
                   )}
                 </li>
